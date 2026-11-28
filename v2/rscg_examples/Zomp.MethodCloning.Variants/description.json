@@ -1,0 +1,22 @@
+{
+  "generator": {
+    "name": "Zomp.MethodCloning.Variants",
+    "nuget": [
+      "https://www.nuget.org/packages/Zomp.MethodCloning.Variants/"
+    ],
+    "link": "https://github.com/zompinc/method-cloning",
+    "author": "Zomp Inc.",
+    "source": "https://github.com/zompinc/method-cloning"
+  },
+  "data": {
+    "goodFor": ["Generate format, type, or mode variants from one written method."],
+    "csprojDemo": "MethodCloningDemo.csproj",
+    "csFiles": ["Program.cs", "ImageExtensions.cs", "Formats.cs"],
+    "excludeDirectoryGenerated": [""],
+    "includeAdditionalFiles": [""]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}
