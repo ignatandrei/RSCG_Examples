@@ -2417,6 +2417,14 @@
       "Source": "https://github.com/AntonBergaker/OutParser",
       "Category": "Serializer",
       "AddedOn": "2026-11-12T00:00:00"
+    },
+    {
+      "Name": "DapperFluentMap",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/DapperFluentMap",
+      "NuGet": "https://www.nuget.org/packages/FluentMap.Generators/",
+      "Source": "https://github.com/rodri-oliveira-dev/Dapper-FluentMap",
+      "Category": "Mapper",
+      "AddedOn": "2026-11-13T00:00:00"
     }
   ]
 }

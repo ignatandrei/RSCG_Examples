@@ -1,0 +1,1 @@
+Roslyn source generators for Dapper.FluentMap that generate supported map registration and materialization helpers at build time.

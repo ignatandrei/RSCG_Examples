@@ -382,18 +382,12 @@ namespace OutParsing {
 		}
 	}
 }
-namespace System.Runtime.CompilerServices {
-
-#pragma warning disable CS9113
-
-	[AttributeUsage(AttributeTargets.Method, AllowMultiple = true)]
-
-	file sealed class InterceptsLocationAttribute(int version, string data) : Attribute {
-
-	}
-
-#pragma warning restore CS9113
-
+namespace System.Runtime.CompilerServices {
+#pragma warning disable CS9113
+	[AttributeUsage(AttributeTargets.Method, AllowMultiple = true)]
+	file sealed class InterceptsLocationAttribute(int version, string data) : Attribute {
+	}
+#pragma warning restore CS9113
 }
 
 ```

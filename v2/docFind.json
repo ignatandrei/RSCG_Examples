@@ -1810,5 +1810,11 @@
     "category": "Serializer",
     "href": "/RSCG_Examples/v2/docs/OutParser/",
     "body": "A C# string parser based on simple templates using source generators."
+  },
+  {
+    "title": "DapperFluentMap",
+    "category": "Mapper",
+    "href": "/RSCG_Examples/v2/docs/DapperFluentMap/",
+    "body": "Roslyn source generators for Dapper.FluentMap that generate supported map registration and materialization helpers at build time."
   }
 ]
