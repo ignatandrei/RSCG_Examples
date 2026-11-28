@@ -1419,7 +1419,7 @@ import DocCardList from '@theme/DocCardList';
         
 
 
-[Dapper FluentMap](/docs/Dapper FluentMap)
+[DapperFluentMap](/docs/DapperFluentMap)
 
 </details>
     
@@ -2340,7 +2340,7 @@ flowchart LR;
 
     Mapper--> Mappa.Generator((Mappa.Generator))
 
-    Mapper--> Dapper FluentMap((Dapper FluentMap))
+    Mapper--> DapperFluentMap((DapperFluentMap))
 
     MCP--> RSCG_MCP2OpenAPI((RSCG_MCP2OpenAPI))
 

@@ -20,7 +20,7 @@ This is the list of 303 ( 16 from Microsoft) RSCG with examples
 
 | No        | Name  | Date | Category |
 | --------- | ----- | ---- | -------- |  
-|303| [Dapper FluentMap by rodri-oliveira-dev ](/docs/Dapper FluentMap)|2026-11-29 => 29 November 2026 | [Mapper](/docs/Categories/Mapper) |
+|303| [DapperFluentMap by rodri-oliveira-dev ](/docs/DapperFluentMap)|2026-11-13 => 13 November 2026 | [Mapper](/docs/Categories/Mapper) |
 |302| [OutParser by Anton Bergaker ](/docs/OutParser)|2026-11-12 => 12 November 2026 | [Serializer](/docs/Categories/Serializer) |
 |301| [Disposify by ruccho ](/docs/Disposify)|2026-11-11 => 11 November 2026 | [Disposer](/docs/Categories/Disposer) |
 |300| [Zomp.MethodCloning.Variants by Zomp Inc. ](/docs/Zomp.MethodCloning.Variants)|2026-11-10 => 10 November 2026 | [Templating](/docs/Categories/Templating) |

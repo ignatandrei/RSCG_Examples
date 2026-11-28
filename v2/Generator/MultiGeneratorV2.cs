@@ -118,7 +118,13 @@ public class MultiGeneratorV2
         if (File.Exists(nameFile))
         { 
             var text=await File.ReadAllTextAsync(nameFile);
+            
+            text = text.Replace("(COMPATIBILITY", $"({d.Generator!.Source}/COMPATIBILITY");
+            text = text.Replace("(USAGE", $"({d.Generator!.Source}/USAGE");
 
+            text = text.Replace("(MIGRATION", $"({d.Generator!.Source}/MIGRATION");
+            text = text.Replace("(website", $"({d.Generator!.Source}/website");
+            
             text = text.Replace("(AGENTS.md", $"({d.Generator!.Source}/AGENTS.md");            
             text = text.Replace("(Directory.Build.props.template", $"({d.Generator!.Source}/Directory.Build.props.template");
             text = text.Replace("(Build.ps1.template", $"({d.Generator!.Source}/Build.ps1.template");

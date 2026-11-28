@@ -1,0 +1,48 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "DapperFluentMap",
+  "steps": 
+  [
+    {
+      "file": "DapperFluentMapDemo/DapperFluentMapDemo.csproj",
+      "description": "First, we add Nuget  [FluentMap.Generators](https://www.nuget.org/packages/FluentMap.Generators/) in csproj  ",
+      "pattern": "FluentMap.Generators"
+    }
+
+        ,{
+        "file": "DapperFluentMapDemo/CustomerMap.cs",
+        "description": "File CustomerMap.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "DapperFluentMapDemo/Customer.cs",
+        "description": "File Customer.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "DapperFluentMapDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project DapperFluentMapDemo/DapperFluentMapDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "DapperFluentMapDemo/DapperFluentMapDemo.csproj",
+        "description": "File DapperFluentMapDemo.csproj  ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "DapperFluentMapDemo/obj/GX/Dapper.FluentMap.Generators/Dapper.FluentMap.Generators.MappingRegistrationGenerator/DapperFluentMapGeneratedRegistration.g.cs",
+        "description": "Generated File 1  from 1 : DapperFluentMapGeneratedRegistration.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

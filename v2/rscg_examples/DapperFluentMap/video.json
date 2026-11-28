@@ -1,5 +1,5 @@
 {
-    "scriptName": "Dapper FluentMap",
+    "scriptName": "DapperFluentMap",
     "steps":
 [
     {"typeStep":"exec","arg":"clipchamp.exe launch"},
@@ -11,9 +11,9 @@
 {"typeStep":"text","arg": "Today I will present FluentMap.Generators . Generating Dapper.FluentMap map registration and supported row materializers at build time. ."},
 {"typeStep":"browser","arg":"https://www.nuget.org/packages/FluentMap.Generators/"},
 {"typeStep":"text","arg": "The whole example is here"},
-{"typeStep":"browser","arg":"https://ignatandrei.github.io/RSCG_Examples/v2/docs/Dapper FluentMap"},
+{"typeStep":"browser","arg":"https://ignatandrei.github.io/RSCG_Examples/v2/docs/DapperFluentMap"},
 {"typeStep":"text","arg": "You can download the code from here"},
-{"typeStep":"browser","arg":"https://ignatandrei.github.io/RSCG_Examples/v2/docs/Dapper FluentMap#download-example-net--c-"},
+{"typeStep":"browser","arg":"https://ignatandrei.github.io/RSCG_Examples/v2/docs/DapperFluentMap#download-example-net--c-"},
 {"typeStep":"text","arg":"Here is the code downloaded "},
 {"typeStep":"exec","arg":"explorer.exe /select,D:\\gth\\RSCG_Examples\\v2\\rscg_examples\\DapperFluentMap\\src\\DapperFluentMapDemo.slnx"},
 {"typeStep":"text","arg": "So , let's start the project with Visual Studio Code "},
@@ -32,7 +32,7 @@
 {"typeStep":"text","arg":" This concludes the project"},
 {"typeStep":"waitseconds","arg":"30"},
 {"typeStep":"text","arg": "Remember, you can download the code from here"},
-{"typeStep":"browser","arg":"https://ignatandrei.github.io/RSCG_Examples/v2/docs/Dapper FluentMap#download-example-net--c-",
+{"typeStep":"browser","arg":"https://ignatandrei.github.io/RSCG_Examples/v2/docs/DapperFluentMap#download-example-net--c-",
 SpeakTest=" "},
 {"typeStep":"waitseconds","arg":"30"},
 ]

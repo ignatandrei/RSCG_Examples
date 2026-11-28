@@ -1,6 +1,6 @@
 {
   "generator": {
-    "name": "Dapper FluentMap",
+    "name": "DapperFluentMap",
     "nuget": [
       "https://www.nuget.org/packages/FluentMap.Generators/"
     ],
