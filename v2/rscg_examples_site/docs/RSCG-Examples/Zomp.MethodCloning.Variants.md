@@ -63,7 +63,7 @@ Zomp Inc.
 ###### Learn more
 
 - [Variants reference](https://github.com/zompinc/method-cloning/docs/variants.md): every rule, the limitations, and migrating from T4.
-- [AGENTS.md](AGENTS.md): how the repository is built and tested, and the rules the core's source files follow.
+- [AGENTS.md](https://github.com/zompinc/method-cloning/AGENTS.md): how the repository is built and tested, and the rules the core's source files follow.
 
 ###### Build
 
