@@ -1,0 +1,54 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "Zomp.MethodCloning.Variants",
+  "steps": 
+  [
+    {
+      "file": "MethodCloningDemo/MethodCloningDemo.csproj",
+      "description": "First, we add Nuget  [Zomp.MethodCloning.Variants](https://www.nuget.org/packages/Zomp.MethodCloning.Variants/) in csproj  ",
+      "pattern": "Zomp.MethodCloning.Variants"
+    }
+
+        ,{
+        "file": "MethodCloningDemo/Formats.cs",
+        "description": "File Formats.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "MethodCloningDemo/ImageExtensions.cs",
+        "description": "File ImageExtensions.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "MethodCloningDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project MethodCloningDemo/MethodCloningDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "MethodCloningDemo/obj/GX/Zomp.MethodCloning.Variants/Zomp.MethodCloning.Variants.VariantGenerator/MethodCloningDemo.ImageExtensions.SaveAsBmp.Png.g.cs",
+        "description": "Generated File 3  from 3 : MethodCloningDemo.ImageExtensions.SaveAsBmp.Png.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "MethodCloningDemo/obj/GX/Zomp.MethodCloning.Variants/Zomp.MethodCloning.Variants.VariantGenerator/MethodCloningDemo.ImageExtensions.SaveAsBmp.Gif.g.cs",
+        "description": "Generated File 2  from 3 : MethodCloningDemo.ImageExtensions.SaveAsBmp.Gif.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "MethodCloningDemo/obj/GX/Zomp.MethodCloning.Variants/Zomp.MethodCloning.Variants.VariantGenerator/CloneVariantsAttribute.g.cs",
+        "description": "Generated File 1  from 3 : CloneVariantsAttribute.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

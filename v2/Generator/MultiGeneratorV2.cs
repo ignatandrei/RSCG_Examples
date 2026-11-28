@@ -482,7 +482,7 @@ public class MultiGeneratorV2
         var dirParent = Directory.GetParent(dirCsproj);
         while(dirParent != null)
         {
-            var files = Directory.GetFiles(dirParent.FullName, "*.sln");
+            var files = Directory.GetFiles(dirParent.FullName, "*.sln*");
             if (files.Length == 1)
             {
                 output.fullPathToSln = files[0];

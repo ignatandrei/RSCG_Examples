@@ -1,0 +1,48 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "DecoratorGenerator",
+  "steps": 
+  [
+    {
+      "file": "DecoratorDemo/DecoratorDemo.csproj",
+      "description": "First, we add Nuget  [DecoratorGenerator](https://www.nuget.org/packages/DecoratorGenerator/) in csproj  ",
+      "pattern": "DecoratorGenerator"
+    }
+
+        ,{
+        "file": "DecoratorDemo/LogPerson.cs",
+        "description": "File LogPerson.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "DecoratorDemo/IPerson.cs",
+        "description": "File IPerson.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "DecoratorDemo/Person.cs",
+        "description": "File Person.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "DecoratorDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project DecoratorDemo/DecoratorDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "DecoratorDemo/obj/GX/DecoratorGenerator/DecoratorGenerator.Main/PersonDecorator.generated.cs",
+        "description": "Generated File 1  from 1 : PersonDecorator.generated.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}
