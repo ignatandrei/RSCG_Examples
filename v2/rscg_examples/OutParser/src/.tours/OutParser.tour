@@ -1,0 +1,42 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "OutParser",
+  "steps": 
+  [
+    {
+      "file": "OutParserDemo/OutParserDemo.csproj",
+      "description": "First, we add Nuget  [OutParser](https://www.nuget.org/packages/OutParser/) in csproj  ",
+      "pattern": "OutParser"
+    }
+
+        ,{
+        "file": "OutParserDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project OutParserDemo/OutParserDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "OutParserDemo/obj/GX/OutParser.Generator/OutParser.Generator.OutParserGenerator/OutParser.Parse.g.cs",
+        "description": "Generated File 3  from 3 : OutParser.Parse.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "OutParserDemo/obj/GX/OutParser.Generator/OutParser.Generator.OutParserGenerator/OutParser.Interceptors.g.cs",
+        "description": "Generated File 2  from 3 : OutParser.Interceptors.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "OutParserDemo/obj/GX/OutParser.Generator/OutParser.Generator.OutParserGenerator/OutParser.Core.g.cs",
+        "description": "Generated File 1  from 3 : OutParser.Core.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

@@ -1,6 +1,6 @@
 <h1>Serializer</h1>
 
-Number RSCG: 12
+Number RSCG: 13
 
         1 [Csvcsharp](/docs/Csvcsharp) [![Nuget](https://img.shields.io/nuget/dt/Csvcsharp?label=Csvcsharp)](https://www.nuget.org/packages/Csvcsharp/) ![GitHub Repo stars](https://img.shields.io/github/stars/nuskey8/Csv-CSharp?style=social) 2025-10-05
     
@@ -14,15 +14,17 @@ Number RSCG: 12
     
         6 [Nino](/docs/Nino) [![Nuget](https://img.shields.io/nuget/dt/Nino?label=Nino)](https://www.nuget.org/packages/Nino/) ![GitHub Repo stars](https://img.shields.io/github/stars/JasonXuDeveloper/Nino?style=social) 2025-08-06
     
-        7 [ProtobufSourceGenerator](/docs/ProtobufSourceGenerator) [![Nuget](https://img.shields.io/nuget/dt/LaDeak.ProtobufSourceGenerator?label=LaDeak.ProtobufSourceGenerator)](https://www.nuget.org/packages/LaDeak.ProtobufSourceGenerator/) ![GitHub Repo stars](https://img.shields.io/github/stars/ladeak/ProtobufSourceGenerator?style=social) 2023-09-24
+        7 [OutParser](/docs/OutParser) [![Nuget](https://img.shields.io/nuget/dt/OutParser?label=OutParser)](https://www.nuget.org/packages/OutParser/) ![GitHub Repo stars](https://img.shields.io/github/stars/AntonBergaker/OutParser?style=social) 2026-11-12
     
-        8 [Schema](/docs/Schema) [![Nuget](https://img.shields.io/nuget/dt/Schema?label=Schema)](https://www.nuget.org/packages/Schema/) ![GitHub Repo stars](https://img.shields.io/github/stars/MeltyPlayer/Schema?style=social) 2025-08-13
+        8 [ProtobufSourceGenerator](/docs/ProtobufSourceGenerator) [![Nuget](https://img.shields.io/nuget/dt/LaDeak.ProtobufSourceGenerator?label=LaDeak.ProtobufSourceGenerator)](https://www.nuget.org/packages/LaDeak.ProtobufSourceGenerator/) ![GitHub Repo stars](https://img.shields.io/github/stars/ladeak/ProtobufSourceGenerator?style=social) 2023-09-24
     
-        9 [serde](/docs/serde) [![Nuget](https://img.shields.io/nuget/dt/serde?label=serde)](https://www.nuget.org/packages/serde/) ![GitHub Repo stars](https://img.shields.io/github/stars/serdedotnet/serde?style=social) 2026-08-20
+        9 [Schema](/docs/Schema) [![Nuget](https://img.shields.io/nuget/dt/Schema?label=Schema)](https://www.nuget.org/packages/Schema/) ![GitHub Repo stars](https://img.shields.io/github/stars/MeltyPlayer/Schema?style=social) 2025-08-13
     
-        10 [StackXML](/docs/StackXML) [![Nuget](https://img.shields.io/nuget/dt/StackXML?label=StackXML)](https://www.nuget.org/packages/StackXML/) ![GitHub Repo stars](https://img.shields.io/github/stars/ZingBallyhoo/StackXML?style=social) 2025-08-01
+        10 [serde](/docs/serde) [![Nuget](https://img.shields.io/nuget/dt/serde?label=serde)](https://www.nuget.org/packages/serde/) ![GitHub Repo stars](https://img.shields.io/github/stars/serdedotnet/serde?style=social) 2026-08-20
     
-        11 [System.Text.Json](/docs/System.Text.Json) [![Nuget](https://img.shields.io/nuget/dt/System.Text.Json?label=System.Text.Json)](https://www.nuget.org/packages/System.Text.Json/) ![GitHub Repo stars](https://img.shields.io/github/stars/dotnet/runtime?style=social) 2023-04-16
+        11 [StackXML](/docs/StackXML) [![Nuget](https://img.shields.io/nuget/dt/StackXML?label=StackXML)](https://www.nuget.org/packages/StackXML/) ![GitHub Repo stars](https://img.shields.io/github/stars/ZingBallyhoo/StackXML?style=social) 2025-08-01
     
-        12 [VYaml](/docs/VYaml) [![Nuget](https://img.shields.io/nuget/dt/VYaml?label=VYaml)](https://www.nuget.org/packages/VYaml/) ![GitHub Repo stars](https://img.shields.io/github/stars/hadashiA/VYaml?style=social) 2025-10-03
+        12 [System.Text.Json](/docs/System.Text.Json) [![Nuget](https://img.shields.io/nuget/dt/System.Text.Json?label=System.Text.Json)](https://www.nuget.org/packages/System.Text.Json/) ![GitHub Repo stars](https://img.shields.io/github/stars/dotnet/runtime?style=social) 2023-04-16
+    
+        13 [VYaml](/docs/VYaml) [![Nuget](https://img.shields.io/nuget/dt/VYaml?label=VYaml)](https://www.nuget.org/packages/VYaml/) ![GitHub Repo stars](https://img.shields.io/github/stars/hadashiA/VYaml?style=social) 2025-10-03
         

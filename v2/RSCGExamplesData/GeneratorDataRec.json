@@ -1823,5 +1823,11 @@
     "Category":18,
     "dtStart":"2026-11-11T00:00:00",
     "show":true
+  },
+  {
+    "ID":"OutParser",
+    "Category":16,
+    "dtStart":"2026-11-12T00:00:00",
+    "show":true
   }
 ]

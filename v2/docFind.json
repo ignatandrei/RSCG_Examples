@@ -1803,6 +1803,12 @@
     "title": "Disposify",
     "category": "Disposer",
     "href": "/RSCG_Examples/v2/docs/Disposify/",
-    "body": "Disposify is a source generator to subscribe / unsubscribe C# events with using-IDisposable\n            pattern."
+    "body": "Disposify is a source generator to subscribe / unsubscribe C# events with using-IDisposable\r\n            pattern."
+  },
+  {
+    "title": "OutParser",
+    "category": "Serializer",
+    "href": "/RSCG_Examples/v2/docs/OutParser/",
+    "body": "A C# string parser based on simple templates using source generators."
   }
 ]

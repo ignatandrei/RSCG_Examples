@@ -2409,6 +2409,14 @@
       "Source": "https://github.com/ruccho/Disposify",
       "Category": "Disposer",
       "AddedOn": "2026-11-11T00:00:00"
+    },
+    {
+      "Name": "OutParser",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/OutParser",
+      "NuGet": "https://www.nuget.org/packages/OutParser/",
+      "Source": "https://github.com/AntonBergaker/OutParser",
+      "Category": "Serializer",
+      "AddedOn": "2026-11-12T00:00:00"
     }
   ]
 }

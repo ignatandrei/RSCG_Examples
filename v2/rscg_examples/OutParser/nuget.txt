@@ -1,0 +1,1 @@
+A C# string parser based on simple templates using source generators.
