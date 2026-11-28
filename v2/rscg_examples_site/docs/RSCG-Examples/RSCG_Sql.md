@@ -49,11 +49,11 @@ Ignat Andrei
 ## Original Readme
 :::note
 
-# RSCG_Sql
+### RSCG_Sql
 
 `RSCG_Sql.Generator` is a netstandard2.0 Roslyn incremental source generator that reads `.sql` files registered as `AdditionalFiles`. It parses each `GO`-separated batch with Microsoft ScriptDom and generates asynchronous methods in a `SqlCommands` class in the consuming project's `RootNamespace`. It emits one source file per SQL AdditionalFile, named using its relative folders and file name joined by underscores (for example, `Sql\Commands.sql` becomes `Sql_Commands.g.cs`). The tests and sample target .NET 10.
 
-## Install from NuGet
+###### Install from NuGet
 
 Install the published [`RSCG_Sql` package](https://www.nuget.org/packages/RSCG_Sql/2026.11.1.1516):
 
@@ -97,7 +97,7 @@ SELECT last_insert_rowid();
 
 Generated methods accept an already-open `DbConnection`, one argument for each SQL variable reference, and an optional `CancellationToken`. They do not open/close connections or create transactions. Annotated result rows are materialized with a public parameterless constructor and public writable properties matched to result column names without case sensitivity. `UPDATE` and `DELETE` batches return the sum of affected rows; non-query DDL batches return `Task`.
 
-## Supported syntax and mappings
+###### Supported syntax and mappings
 
 - Batches are separated by a standalone `GO` line; SQL comments use `--`.
 - Supported operation forms are `SELECT` with `@Returns`, `INSERT` with `@IdType` and a recognized identity expression, `UPDATE`/`DELETE`, and non-query statements such as DDL. Each batch produces one method.
@@ -105,7 +105,7 @@ Generated methods accept an already-open `DbConnection`, one argument for each S
 - SQL declaration types map naturally: integer, bigint, smallint, tinyint, bit, uniqueidentifier, decimal/numeric/money, float/real, date/datetime, time, binary, and character/text types map to their corresponding C# primitives, `Guid`, `DateTime`, `TimeSpan`, `byte[]`, and `string`. Types the generator cannot infer use `object?`.
 - SQL dialect extensions must be accepted by the SQL Server ScriptDom parser. Malformed batches, missing/invalid annotations, unsupported identity forms, ambiguous result sets, and duplicate method names produce compiler errors rather than generated fallback behavior.
 
-## Build and tests
+###### Build and tests
 
 ```powershell
 dotnet build RSCG_Sql.slnx

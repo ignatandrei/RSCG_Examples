@@ -298,3 +298,4 @@ Nr,Key,Source,Category
 297,NanoByte.CloneGenerator, ,Clone
 298,Mappa.Generator, https://github.com/sanelli/Mappa,Mapper
 299,RSCG_Sql, https://github.com/ignatandrei/RSCG_Sql,FilesToCode
+300,Zomp.MethodCloning.Variants, https://github.com/zompinc/method-cloning,Templating

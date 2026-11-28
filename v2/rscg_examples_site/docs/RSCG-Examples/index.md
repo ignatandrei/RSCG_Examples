@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 299 RSCG list by category
-description: 299 RSCG list by category
+title: 300 RSCG list by category
+description: 300 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -1681,7 +1681,7 @@ import DocCardList from '@theme/DocCardList';
 ## Templating 
 <details>
     
-  <summary>Expand Templating =>examples:12</summary>
+  <summary>Expand Templating =>examples:13</summary>
         
 
 
@@ -1741,6 +1741,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [InlineComposition](/docs/InlineComposition)
+
+        
+
+
+[Zomp.MethodCloning.Variants](/docs/Zomp.MethodCloning.Variants)
 
 </details>
     
@@ -2413,6 +2418,8 @@ flowchart LR;
     Templating--> Tortuga.Shipwright((Tortuga.Shipwright))
 
     Templating--> InlineComposition((InlineComposition))
+
+    Templating--> Zomp.MethodCloning.Variants((Zomp.MethodCloning.Variants))
 
     Tests--> Rocks((Rocks))
 

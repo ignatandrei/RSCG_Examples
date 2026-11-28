@@ -313,6 +313,7 @@ input-files:
 - examples/NanoByte.CloneGenerator.html
 - examples/Mappa.Generator.html
 - examples/RSCG_Sql.html
+- examples/Zomp.MethodCloning.Variants.html
 
 # or you may use input-file: with a single value
 # defaults:

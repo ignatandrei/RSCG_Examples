@@ -1,6 +1,6 @@
 <h1>Templating</h1>
 
-Number RSCG: 12
+Number RSCG: 13
 
         1 [Gobie](/docs/Gobie) [![Nuget](https://img.shields.io/nuget/dt/Gobie?label=Gobie)](https://www.nuget.org/packages/Gobie/) ![GitHub Repo stars](https://img.shields.io/github/stars/GobieGenerator/Gobie?style=social) 2023-08-22
     
@@ -25,4 +25,6 @@ Number RSCG: 12
         11 [spreadcheetah](/docs/spreadcheetah) [![Nuget](https://img.shields.io/nuget/dt/spreadcheetah?label=spreadcheetah)](https://www.nuget.org/packages/spreadcheetah/) ![GitHub Repo stars](https://img.shields.io/github/stars/sveinungf/spreadcheetah?style=social) 2023-08-13
     
         12 [Tortuga.Shipwright](/docs/Tortuga.Shipwright) [![Nuget](https://img.shields.io/nuget/dt/Tortuga.Shipwright?label=Tortuga.Shipwright)](https://www.nuget.org/packages/Tortuga.Shipwright/) ![GitHub Repo stars](https://img.shields.io/github/stars/TortugaResearch/Tortuga.Shipwright?style=social) 2025-07-21
+    
+        13 [Zomp.MethodCloning.Variants](/docs/Zomp.MethodCloning.Variants) [![Nuget](https://img.shields.io/nuget/dt/Zomp.MethodCloning.Variants?label=Zomp.MethodCloning.Variants)](https://www.nuget.org/packages/Zomp.MethodCloning.Variants/) ![GitHub Repo stars](https://img.shields.io/github/stars/zompinc/method-cloning?style=social) 2026-11-10
         
