@@ -1780,5 +1780,17 @@
     "category": "Clone",
     "href": "/RSCG_Examples/v2/docs/NanoByte.CloneGenerator/",
     "body": "Roslyn source generator for deep Clone() methods. Annotate a partial class with [Cloneable] and the member-by-member copy is generated at compile time."
+  },
+  {
+    "title": "Mappa.Generator",
+    "category": "Mapper",
+    "href": "/RSCG_Examples/v2/docs/Mappa.Generator/",
+    "body": "Mappa source generator."
+  },
+  {
+    "title": "RSCG_Sql",
+    "category": "FilesToCode",
+    "href": "/RSCG_Examples/v2/docs/RSCG_Sql/",
+    "body": "Roslyn incremental source generator that creates asynchronous database operations from SQL files."
   }
 ]
