@@ -15,9 +15,9 @@
 {"typeStep":"text","arg": "You can download the code from here"},
 {"typeStep":"browser","arg":"https://ignatandrei.github.io/RSCG_Examples/v2/docs/EndpointHelpers#download-example-net--c-"},
 {"typeStep":"text","arg":"Here is the code downloaded "},
-{"typeStep":"exec","arg":"explorer.exe /select,D:\\gth\\RSCG_Examples\\v2\\Generator.sln"},
+{"typeStep":"exec","arg":"explorer.exe /select,D:\\gth\\RSCG_Examples\\v2\\rscg_examples\\EndpointHelpers\\src\\TestMVC.slnx"},
 {"typeStep":"text","arg": "So , let's start the project with Visual Studio Code "},
-{"typeStep":"stepvscode","arg": "-n D:\\gth\\RSCG_Examples\\v2"},
+{"typeStep":"stepvscode","arg": "-n D:\\gth\\RSCG_Examples\\v2\\rscg_examples\\EndpointHelpers\\src"},
 
 {"typeStep":"text","arg": "To use it ,you will put the Nuget EndpointHelpers into the csproj "},
 

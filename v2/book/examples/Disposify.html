@@ -1,0 +1,64 @@
+
+<h1>RSCG nr 301 :  Disposify</h1>
+
+<h2>Info</h2>
+Nuget : <a href="https://www.nuget.org/packages/Disposify/" target="_blank">https://www.nuget.org/packages/Disposify/</a>
+
+<p>You can find more details at : <a href="https://github.com/ruccho/Disposify" target="_blank"> https://github.com/ruccho/Disposify</a></p>
+
+<p>Author :ruccho</p>
+
+<p>Source: <a href="https://github.com/ruccho/Disposify" target="_blank">https://github.com/ruccho/Disposify</a> </p>
+
+<h2>About</h2>
+
+Subscribing and unsubscribing C# events with the using-dispose pattern### PurposeDisposify generates typed IDisposable subscriptions for events. A subscription is automatically removed when its disposable scope ends.### How to Use```csharp showLineNumbersvar publisher = new Publisher();using (publisher.Disposify().Changed(value =&gt;{    Console.WriteLine($&quot;Received: {value}&quot;);})){    publisher.Raise(&quot;while subscribed&quot;);}publisher.Raise(&quot;after disposal&quot;);```The source generator replaces the dynamic-looking Disposify call with a performant typed overload.
+
+<h2>
+    How to use
+</h2>
+<h3>
+    Add reference to the  <a href="https://www.nuget.org/packages/Disposify/" target="_blank">Disposify</a> in the csproj
+</h3>
+<img src="images/Disposify/DisposifyDemo.csproj.png" width="580" height="580" />
+
+<h3>This was for me the <b>starting</b> code</h3>
+
+        <br />
+        I have <b>coded</b> the file Program.cs
+        <br />
+    <img src="images/Disposify/csFiles/Program.cs.png" width="580" height="580" />
+    <hr />
+    
+        <br />
+        I have <b>coded</b> the file Publisher.cs
+        <br />
+    <img src="images/Disposify/csFiles/Publisher.cs.png" width="580" height="580" />
+    <hr />
+    <h3>And here are the <i>generated</i> files</h3>
+
+        <br />
+        The file <i>generated</i> is DefaultDisposifierExtension.g.cs
+        <br />
+    <img src="images/Disposify/generated/DefaultDisposifierExtension.g.cs.png" width="580" height="580" />
+    
+        <br />
+        The file <i>generated</i> is Disposifiers.g.cs
+        <br />
+    <img src="images/Disposify/generated/Disposifiers.g.cs.png" width="580" height="580" />
+    
+<p>
+    You can download the code and this page as pdf from
+    <a target="_blank" href='https://ignatandrei.github.io/RSCG_Examples/v2/docs/Disposify'>
+        https://ignatandrei.github.io/RSCG_Examples/v2/docs/Disposify
+    </a>
+</p>
+
+
+<p>
+    You can see the whole list at 
+    <a target="_blank" href='https://ignatandrei.github.io/RSCG_Examples/v2/docs/List-of-RSCG'>
+        https://ignatandrei.github.io/RSCG_Examples/v2/docs/List-of-RSCG
+    </a>
+</p>
+

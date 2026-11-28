@@ -1,0 +1,42 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "Pekspro.DataAnnotationValuesExtractor",
+  "steps": 
+  [
+    {
+      "file": "Attr/Attr.csproj",
+      "description": "First, we add Nuget  [Pekspro.DataAnnotationValuesExtractor](https://www.nuget.org/packages/Pekspro.DataAnnotationValuesExtractor/) in csproj  ",
+      "pattern": "Pekspro.DataAnnotationValuesExtractor"
+    }
+
+        ,{
+        "file": "Attr/Values.cs",
+        "description": "File Values.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "Attr/Person.cs",
+        "description": "File Person.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "Attr/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project Attr/Attr.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "Attr/obj/GX/Pekspro.DataAnnotationValuesExtractor/Pekspro.DataAnnotationValuesExtractor.DataAnnotationValuesExtractor/Values.g.cs",
+        "description": "Generated File 1  from 1 : Values.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

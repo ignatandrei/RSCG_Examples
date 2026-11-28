@@ -1,0 +1,42 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "Disposify",
+  "steps": 
+  [
+    {
+      "file": "DisposifyDemo/DisposifyDemo.csproj",
+      "description": "First, we add Nuget  [Disposify](https://www.nuget.org/packages/Disposify/) in csproj  ",
+      "pattern": "Disposify"
+    }
+
+        ,{
+        "file": "DisposifyDemo/Publisher.cs",
+        "description": "File Publisher.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "DisposifyDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project DisposifyDemo/DisposifyDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "DisposifyDemo/obj/GX/Disposify.Generators/Disposify.Generators.DisposifierGenerator/Disposifiers.g.cs",
+        "description": "Generated File 2  from 2 : Disposifiers.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "DisposifyDemo/obj/GX/Disposify.Generators/Disposify.Generators.DisposifierGenerator/DefaultDisposifierExtension.g.cs",
+        "description": "Generated File 1  from 2 : DefaultDisposifierExtension.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

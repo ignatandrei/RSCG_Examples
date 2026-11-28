@@ -1,0 +1,36 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "Bennewitz.Ninja.AutoVersioning",
+  "steps": 
+  [
+    {
+      "file": "InfoPrj/InfoPrj.csproj",
+      "description": "First, we add Nuget  [Bennewitz.Ninja.AutoVersioning](https://www.nuget.org/packages/Bennewitz.Ninja.AutoVersioning/) in csproj  ",
+      "pattern": "Bennewitz.Ninja.AutoVersioning"
+    }
+
+        ,{
+        "file": "InfoPrj/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project InfoPrj/InfoPrj.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "InfoPrj/obj/GX/Bennewitz.Ninja.AutoVersioning.SourceGenerators/Bennewitz.Ninja.AutoVersioning.SourceGenerators.AssemblyInfoGenerator/DirectoryBuildInfo.g.cs",
+        "description": "Generated File 2  from 2 : DirectoryBuildInfo.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "InfoPrj/obj/GX/Bennewitz.Ninja.AutoVersioning.SourceGenerators/Bennewitz.Ninja.AutoVersioning.SourceGenerators.AssemblyInfoGenerator/AutoVersionedAssemblyInfo.g.cs",
+        "description": "Generated File 1  from 2 : AutoVersionedAssemblyInfo.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}
