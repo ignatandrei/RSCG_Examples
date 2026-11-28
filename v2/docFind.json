@@ -1798,5 +1798,11 @@
     "category": "Templating",
     "href": "/RSCG_Examples/v2/docs/Zomp.MethodCloning.Variants/",
     "body": "A source generator which writes the variants of a method from the one written by hand: SaveAsBmp becomes SaveAsGif and SaveAsPng, with their types and documentation. Replaces T4 templates which stamp out the same method once per type."
+  },
+  {
+    "title": "Disposify",
+    "category": "Disposer",
+    "href": "/RSCG_Examples/v2/docs/Disposify/",
+    "body": "Disposify is a source generator to subscribe / unsubscribe C# events with using-IDisposable\n            pattern."
   }
 ]

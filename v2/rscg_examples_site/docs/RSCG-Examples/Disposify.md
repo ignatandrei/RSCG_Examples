@@ -50,7 +50,7 @@ ruccho
 ## Original Readme
 :::note
 
-# Disposify
+### Disposify
 
 > [!WARNING]
 > Currently very experimental.
@@ -97,13 +97,13 @@ public class C
 }
 ```
 
-## Installation
+###### Installation
 
-### NuGet
+######### NuGet
 
 Install from https://www.nuget.org/packages/Disposify/ .
 
-### Unity
+######### Unity
 
 Unity 2022.3.12f1 and later is supported.
 
@@ -113,23 +113,23 @@ Add a git dependency to package manager:
 https://github.com/ruccho/Disposify.git?path=/Disposify.Unity/Packages/com.ruccho.disposify
 ```
 
-## Features
+###### Features
 
  - Disposifying events declared in non-generic classes
 
-### Not supported yet
+######### Not supported yet
 
  - Disposifying events declared in generic types and value types
 
 
-## Performance
+###### Performance
 
  - Returned `IDisposable`s are automatically pooled after the disposal.
  - `Disposify()` seems to return `dynamic` but is replaced by performant overload (no dynamic, no boxed) by the source generator.
 
-## Usages
+###### Usages
 
-### Disposifying static events
+######### Disposifying static events
 
 For **instance** types, use `((T)null).Disposify()`.
 

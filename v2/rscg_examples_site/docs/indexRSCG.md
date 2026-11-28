@@ -20,7 +20,7 @@ This is the list of 301 ( 16 from Microsoft) RSCG with examples
 
 | No        | Name  | Date | Category |
 | --------- | ----- | ---- | -------- |  
-|301| [Disposify by ruccho ](/docs/Disposify)|2026-11-28 => 28 November 2026 | [Disposer](/docs/Categories/Disposer) |
+|301| [Disposify by ruccho ](/docs/Disposify)|2026-11-11 => 11 November 2026 | [Disposer](/docs/Categories/Disposer) |
 |300| [Zomp.MethodCloning.Variants by Zomp Inc. ](/docs/Zomp.MethodCloning.Variants)|2026-11-10 => 10 November 2026 | [Templating](/docs/Categories/Templating) |
 |299| [RSCG_Sql by Ignat Andrei ](/docs/RSCG_Sql)|2026-11-09 => 09 November 2026 | [FilesToCode](/docs/Categories/FilesToCode) |
 |298| [Mappa.Generator by Stefano Anelli ](/docs/Mappa.Generator)|2026-10-03 => 03 October 2026 | [Mapper](/docs/Categories/Mapper) |
