@@ -1,0 +1,33 @@
+{
+  "generator": {
+    "name": "Dapper FluentMap",
+    "nuget": [
+      "https://www.nuget.org/packages/FluentMap.Generators/"
+    ],
+    "link": "https://github.com/rodri-oliveira-dev/Dapper-FluentMap",
+    "author": "rodri-oliveira-dev",
+    "source": "https://github.com/rodri-oliveira-dev/Dapper-FluentMap"
+  },
+  "data": {
+    "goodFor": [
+      "Generating Dapper.FluentMap map registration and supported row materializers at build time."
+    ],
+    "csprojDemo": "DapperFluentMapDemo.csproj",
+    "csFiles": [
+      "DapperFluentMapDemo.csproj",
+      "Program.cs",
+      "Customer.cs",
+      "CustomerMap.cs"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      ""
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}
