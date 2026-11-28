@@ -1,0 +1,31 @@
+{
+  "generator": {
+    "name": "OutParser",
+    "nuget": [
+      "https://www.nuget.org/packages/OutParser/"
+    ],
+    "link": "https://github.com/AntonBergaker/OutParser",
+    "author": "Anton Bergaker",
+    "source": "https://github.com/AntonBergaker/OutParser"
+  },
+  "data": {
+    "goodFor": [
+      "Parsing typed values and collections from strings using templates",
+      "OutParser generates interceptors for literal templates. It requires .NET 9 or later and the OutParsing interceptor namespace."
+    ],
+    "csprojDemo": "OutParserDemo.csproj",
+    "csFiles": [
+      "Program.cs"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      ""
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}
