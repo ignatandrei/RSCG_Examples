@@ -2393,6 +2393,14 @@
       "Source": "https://github.com/ignatandrei/RSCG_Sql",
       "Category": "FilesToCode",
       "AddedOn": "2026-11-09T00:00:00"
+    },
+    {
+      "Name": "Zomp.MethodCloning.Variants",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Zomp.MethodCloning.Variants",
+      "NuGet": "https://www.nuget.org/packages/Zomp.MethodCloning.Variants/",
+      "Source": "https://github.com/zompinc/method-cloning",
+      "Category": "Templating",
+      "AddedOn": "2026-11-10T00:00:00"
     }
   ]
 }
