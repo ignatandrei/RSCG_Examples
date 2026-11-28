@@ -297,3 +297,4 @@ Nr,Key,Source,Category
 296,ModernLibs.FileHelpers, https://github.com/ModernLibs/FileHelpers/,Serializer
 297,NanoByte.CloneGenerator, ,Clone
 298,Mappa.Generator, https://github.com/sanelli/Mappa,Mapper
+299,RSCG_Sql, https://github.com/ignatandrei/RSCG_Sql,FilesToCode

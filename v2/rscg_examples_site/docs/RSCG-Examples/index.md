@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 298 RSCG list by category
-description: 298 RSCG list by category
+title: 299 RSCG list by category
+description: 299 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -1008,7 +1008,7 @@ import DocCardList from '@theme/DocCardList';
 ## FilesToCode 
 <details>
     
-  <summary>Expand FilesToCode =>examples:23</summary>
+  <summary>Expand FilesToCode =>examples:24</summary>
         
 
 
@@ -1123,6 +1123,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [Slang.Net](/docs/Slang.Net)
+
+        
+
+
+[RSCG_Sql](/docs/RSCG_Sql)
 
 </details>
     
@@ -2214,6 +2219,8 @@ flowchart LR;
     FilesToCode--> MagicConstants((MagicConstants))
 
     FilesToCode--> Slang.Net((Slang.Net))
+
+    FilesToCode--> RSCG_Sql((RSCG_Sql))
 
     FunctionalProgramming--> dunet((dunet))
 

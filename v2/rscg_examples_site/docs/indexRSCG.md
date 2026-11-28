@@ -7,9 +7,9 @@ slug: /List-of-RSCG
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 
-## 298 RSCG with examples in descending chronological order
+## 299 RSCG with examples in descending chronological order
 
-This is the list of 298 ( 16 from Microsoft) RSCG with examples 
+This is the list of 299 ( 16 from Microsoft) RSCG with examples 
 
 [See by category](/docs/rscg-examples) [See as json](/exports/RSCG.json) [See as Excel](/exports/RSCG.xlsx)
 
@@ -20,6 +20,7 @@ This is the list of 298 ( 16 from Microsoft) RSCG with examples
 
 | No        | Name  | Date | Category |
 | --------- | ----- | ---- | -------- |  
+|299| [RSCG_Sql by Ignat Andrei ](/docs/RSCG_Sql)|2026-11-09 => 09 November 2026 | [FilesToCode](/docs/Categories/FilesToCode) |
 |298| [Mappa.Generator by Stefano Anelli ](/docs/Mappa.Generator)|2026-10-03 => 03 October 2026 | [Mapper](/docs/Categories/Mapper) |
 |297| [NanoByte.CloneGenerator by  ](/docs/NanoByte.CloneGenerator)|2026-10-02 => 02 October 2026 | [Clone](/docs/Categories/Clone) |
 |296| [ModernLibs.FileHelpers by Piotr-Nawrot ](/docs/ModernLibs.FileHelpers)|2026-10-01 => 01 October 2026 | [Serializer](/docs/Categories/Serializer) |

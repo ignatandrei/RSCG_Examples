@@ -1,0 +1,1 @@
+Roslyn incremental source generator that creates asynchronous database operations from SQL files.

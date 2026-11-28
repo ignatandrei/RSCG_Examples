@@ -2385,6 +2385,14 @@
       "Source": "https://github.com/sanelli/Mappa",
       "Category": "Mapper",
       "AddedOn": "2026-10-03T00:00:00"
+    },
+    {
+      "Name": "RSCG_Sql",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/RSCG_Sql",
+      "NuGet": "https://www.nuget.org/packages/RSCG_Sql/",
+      "Source": "https://github.com/ignatandrei/RSCG_Sql",
+      "Category": "FilesToCode",
+      "AddedOn": "2026-11-09T00:00:00"
     }
   ]
 }

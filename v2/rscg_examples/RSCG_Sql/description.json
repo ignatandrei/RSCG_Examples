@@ -1,0 +1,22 @@
+{
+   "generator":{
+      "name":"RSCG_Sql",
+      "nuget":[
+         "https://www.nuget.org/packages/RSCG_Sql/"
+      ],
+      "link":"https://github.com/ignatandrei/RSCG_Sql",
+      "author":"Ignat Andrei",
+      "source":"https://github.com/ignatandrei/RSCG_Sql"
+   },
+   "data":{
+      "goodFor":["Generating sql commands in C# from text "],
+      "csprojDemo":"RSCG_Sql.Sample.csproj",
+      "csFiles":["Program.cs","Commands.sql"],
+      "excludeDirectoryGenerated":[""],
+      "includeAdditionalFiles":[""]
+   },
+   "links":{
+      "blog":"",
+      "video":""
+   }
+}

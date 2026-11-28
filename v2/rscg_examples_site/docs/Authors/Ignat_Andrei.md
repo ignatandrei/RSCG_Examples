@@ -1,6 +1,6 @@
 # Author : Ignat Andrei
 
-Number RSCG: 25
+Number RSCG: 26
 
 
         1 [RSCG_TimeBombComment](/docs/RSCG_TimeBombComment) [![Nuget](https://img.shields.io/nuget/dt/RSCG_TimeBombComment?label=RSCG_TimeBombComment)](https://www.nuget.org/packages/RSCG_TimeBombComment/) ![GitHub Repo stars](https://img.shields.io/github/stars/ignatandrei/RSCG_TimeBombComment?style=social) 2023-04-16
@@ -52,4 +52,6 @@ Number RSCG: 25
         24 [RSCG_MCP2File](/docs/RSCG_MCP2File) [![Nuget](https://img.shields.io/nuget/dt/RSCG_MCP2File?label=RSCG_MCP2File)](https://www.nuget.org/packages/RSCG_MCP2File/) ![GitHub Repo stars](https://img.shields.io/github/stars/ignatandrei/RSCG_OpenApi2MCP?style=social) 2025-11-15
     
         25 [RSCG_idempotency](/docs/RSCG_idempotency) [![Nuget](https://img.shields.io/nuget/dt/RSCG_idempotency?label=RSCG_idempotency)](https://www.nuget.org/packages/RSCG_idempotency/) ![GitHub Repo stars](https://img.shields.io/github/stars/ignatandrei/RSCG_idempotency?style=social) 2026-01-28
+    
+        26 [RSCG_Sql](/docs/RSCG_Sql) [![Nuget](https://img.shields.io/nuget/dt/RSCG_Sql?label=RSCG_Sql)](https://www.nuget.org/packages/RSCG_Sql/) ![GitHub Repo stars](https://img.shields.io/github/stars/ignatandrei/RSCG_Sql?style=social) 2026-11-09
     
