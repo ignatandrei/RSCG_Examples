@@ -1,0 +1,50 @@
+{
+  "generator": {
+    "name": "Disposify",
+    "nuget": [
+      "https://www.nuget.org/packages/Disposify/"
+    ],
+    "link": "https://github.com/ruccho/Disposify",
+    "author": "ruccho",
+    "source": "https://github.com/ruccho/Disposify"
+  },
+  "data": {
+    "goodFor": [
+      "Subscribing and unsubscribing C# events with the using-dispose pattern",
+      "### Purpose",
+      "Disposify generates typed IDisposable subscriptions for events. A subscription is automatically removed when its disposable scope ends.",
+      "",
+      "### How to Use",
+      "```csharp showLineNumbers",
+      "var publisher = new Publisher();",
+      "",
+      "using (publisher.Disposify().Changed(value =>",
+      "{",
+      "    Console.WriteLine($\"Received: {value}\");",
+      "}))",
+      "{",
+      "    publisher.Raise(\"while subscribed\");",
+      "}",
+      "",
+      "publisher.Raise(\"after disposal\");",
+      "```",
+      "",
+      "The source generator replaces the dynamic-looking Disposify call with a performant typed overload."
+    ],
+    "csprojDemo": "DisposifyDemo.csproj",
+    "csFiles": [
+      "Program.cs",
+      "Publisher.cs"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      ""
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

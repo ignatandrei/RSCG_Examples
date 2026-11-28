@@ -1,0 +1,2 @@
+Disposify is a source generator to subscribe / unsubscribe C# events with using-IDisposable
+            pattern.

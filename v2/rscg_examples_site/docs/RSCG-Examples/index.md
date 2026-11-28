@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 300 RSCG list by category
-description: 300 RSCG list by category
+title: 301 RSCG list by category
+description: 301 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -524,7 +524,7 @@ import DocCardList from '@theme/DocCardList';
 ## Disposer 
 <details>
     
-  <summary>Expand Disposer =>examples:8</summary>
+  <summary>Expand Disposer =>examples:9</summary>
         
 
 
@@ -564,6 +564,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [ReflectionIT.DisposeGenerator](/docs/ReflectionIT.DisposeGenerator)
+
+        
+
+
+[Disposify](/docs/Disposify)
 
 </details>
     
@@ -2020,6 +2025,8 @@ flowchart LR;
     Disposer--> Dirge((Dirge))
 
     Disposer--> ReflectionIT.DisposeGenerator((ReflectionIT.DisposeGenerator))
+
+    Disposer--> Disposify((Disposify))
 
     Documentation--> REslava.ResultFlow((REslava.ResultFlow))
 
