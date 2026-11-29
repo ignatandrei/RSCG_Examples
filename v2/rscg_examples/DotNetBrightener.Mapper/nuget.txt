@@ -1,0 +1,1 @@
+DotNetBrightener.Mapper is a compile-time DTO and projection generator. It generates source constructors, LINQ projection expressions, and optional reverse mapping from a MappingTarget source type.
