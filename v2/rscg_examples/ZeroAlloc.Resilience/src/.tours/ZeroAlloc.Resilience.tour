@@ -1,0 +1,30 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "ZeroAlloc.Resilience",
+  "steps": 
+  [
+    {
+      "file": "ZeroAllocResilienceDemo/ZeroAllocResilienceDemo.csproj",
+      "description": "First, we add Nuget  [ZeroAlloc.Resilience](https://www.nuget.org/packages/ZeroAlloc.Resilience/) in csproj  ",
+      "pattern": "ZeroAlloc.Resilience"
+    }
+
+        ,{
+        "file": "ZeroAllocResilienceDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project ZeroAllocResilienceDemo/ZeroAllocResilienceDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "ZeroAllocResilienceDemo/obj/GX/ZeroAlloc.Resilience.Generator/ZeroAlloc.Resilience.Generator.ResilienceGenerator/IWeatherClient.Resilience.g.cs",
+        "description": "Generated File 1  from 1 : IWeatherClient.Resilience.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

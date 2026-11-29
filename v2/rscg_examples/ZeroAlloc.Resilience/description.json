@@ -1,0 +1,24 @@
+{
+  "generator": {
+    "name": "ZeroAlloc.Resilience",
+    "nuget": [
+      "https://www.nuget.org/packages/ZeroAlloc.Resilience/"
+    ],
+    "link": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience",
+    "author": "Marcel Roozekrans",
+    "source": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience"
+  },
+  "data": {
+    "goodFor": [
+      "Generating resilience proxies with retry, timeout, rate limiting, and circuit-breaker policies"
+    ],
+    "csprojDemo": "ZeroAllocResilienceDemo.csproj",
+    "csFiles": [
+      "Program.cs"
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

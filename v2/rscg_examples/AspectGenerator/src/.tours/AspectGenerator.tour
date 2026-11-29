@@ -31,13 +31,19 @@
 
         ,{
         "file": "AG/obj/GX/AspectGenerator/AspectGenerator.AspectSourceGenerator/Interceptors.g.cs",
-        "description": "Generated File 2  from 2 : Interceptors.g.cs ",
+        "description": "Generated File 3  from 3 : Interceptors.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "AG/obj/GX/AspectGenerator/AspectGenerator.AspectSourceGenerator/AspectGeneratorOptionsAttribute.g.cs",
+        "description": "Generated File 2  from 3 : AspectGeneratorOptionsAttribute.g.cs ",
         "line": 1
         }
     
         ,{
         "file": "AG/obj/GX/AspectGenerator/AspectGenerator.AspectSourceGenerator/AspectAttribute.g.cs",
-        "description": "Generated File 1  from 2 : AspectAttribute.g.cs ",
+        "description": "Generated File 1  from 3 : AspectAttribute.g.cs ",
         "line": 1
         }
     

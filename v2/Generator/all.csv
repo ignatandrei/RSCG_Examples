@@ -305,3 +305,4 @@ Nr,Key,Source,Category
 304,DotNetBrightener.Mapper, https://github.com/dotnetbrightener/dotnet-brightener-framework,Mapper
 305,BinaryBundle, https://github.com/AntonBergaker/BinaryBundle,Serializer
 306,DevSourceObjectMapping, https://github.com/Devsourceio/devsource-object-mapping,Mapper
+307,ZeroAlloc.Resilience, https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience,AOP
