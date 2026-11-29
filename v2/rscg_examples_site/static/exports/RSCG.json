@@ -2465,6 +2465,14 @@
       "Source": "https://github.com/Nertti-Technologies/Synthetix",
       "Category": "Mapper",
       "AddedOn": "2026-11-18T00:00:00"
+    },
+    {
+      "Name": "VoloGen",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/VoloGen",
+      "NuGet": "https://www.nuget.org/packages/VoloGen.Parsable/",
+      "Source": "https://github.com/OleksandrTsvirkun/VoloGen",
+      "Category": "EnhancementClass",
+      "AddedOn": "2026-11-19T00:00:00"
     }
   ]
 }
