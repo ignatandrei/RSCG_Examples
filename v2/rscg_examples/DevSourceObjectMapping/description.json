@@ -1,0 +1,26 @@
+{
+  "generator": {
+    "name": "DevSource.ObjectMapping",
+    "nuget": [
+      "https://www.nuget.org/packages/DevSource.ObjectMapping/"
+    ],
+    "link": "https://github.com/Devsourceio/devsource-object-mapping",
+    "author": "DevSource Team",
+    "source": "https://github.com/Devsourceio/devsource-object-mapping"
+  },
+  "data": {
+    "goodFor": [
+      "Compile-time object mapping"
+    ],
+    "csprojDemo": "DevSourceObjectMappingDemo.csproj",
+    "csFiles": [
+      "Program.cs",
+      "Person.cs",
+      "PersonDto.cs"
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

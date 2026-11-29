@@ -2,7 +2,7 @@
 
 Number RSCG: 14
 
-        1 [BinaryBundle](/docs/BinaryBundle) [![Nuget](https://img.shields.io/nuget/dt/BinaryBundle?label=BinaryBundle)](https://www.nuget.org/packages/BinaryBundle/) ![GitHub Repo stars](https://img.shields.io/github/stars/AntonBergaker/BinaryBundle?style=social) 2026-11-16
+        1 [BinaryBundle](/docs/BinaryBundle) [![Nuget](https://img.shields.io/nuget/dt/BinaryBundle?label=BinaryBundle)](https://www.nuget.org/packages/BinaryBundle/) ![GitHub Repo stars](https://img.shields.io/github/stars/AntonBergaker/BinaryBundle?style=social) 2026-11-15
     
         2 [Csvcsharp](/docs/Csvcsharp) [![Nuget](https://img.shields.io/nuget/dt/Csvcsharp?label=Csvcsharp)](https://www.nuget.org/packages/Csvcsharp/) ![GitHub Repo stars](https://img.shields.io/github/stars/nuskey8/Csv-CSharp?style=social) 2025-10-05
     

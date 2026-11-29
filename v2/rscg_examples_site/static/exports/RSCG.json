@@ -2440,6 +2440,14 @@
       "NuGet": "https://www.nuget.org/packages/BinaryBundle/",
       "Source": "https://github.com/AntonBergaker/BinaryBundle",
       "Category": "Serializer",
+      "AddedOn": "2026-11-15T00:00:00"
+    },
+    {
+      "Name": "DevSource.ObjectMapping",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/DevSourceObjectMapping",
+      "NuGet": "https://www.nuget.org/packages/DevSource.ObjectMapping/",
+      "Source": "https://github.com/Devsourceio/devsource-object-mapping",
+      "Category": "Mapper",
       "AddedOn": "2026-11-16T00:00:00"
     }
   ]
