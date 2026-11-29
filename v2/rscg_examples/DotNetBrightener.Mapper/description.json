@@ -1,0 +1,34 @@
+{
+  "generator": {
+    "name": "DotNetBrightener.Mapper",
+    "nuget": [
+      "https://www.nuget.org/packages/DotNetBrightener.Mapper/"
+    ],
+    "link": "https://github.com/dotnetbrightener/dotnet-brightener-framework",
+    "author": "Vampire Coder",
+    "source": "https://github.com/dotnetbrightener/dotnet-brightener-framework"
+  },
+  "data": {
+    "goodFor": [
+      "Compile-time DTO and projection mapping",
+      "Generating source constructors and LINQ projection expressions",
+      "Excluding sensitive source properties from target DTOs"
+    ],
+    "csprojDemo": "MapperDemo.csproj",
+    "csFiles": [
+      "Program.cs",
+      "Person.cs",
+      "PersonDto.cs"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      ""
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}
