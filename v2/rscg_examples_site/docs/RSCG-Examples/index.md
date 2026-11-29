@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 304 RSCG list by category
-description: 304 RSCG list by category
+title: 305 RSCG list by category
+description: 305 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -1605,7 +1605,7 @@ import DocCardList from '@theme/DocCardList';
 ## Serializer 
 <details>
     
-  <summary>Expand Serializer =>examples:13</summary>
+  <summary>Expand Serializer =>examples:14</summary>
         
 
 
@@ -1670,6 +1670,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [OutParser](/docs/OutParser)
+
+        
+
+
+[BinaryBundle](/docs/BinaryBundle)
 
 </details>
     
@@ -2418,6 +2423,8 @@ flowchart LR;
     Serializer--> ModernLibs.FileHelpers((ModernLibs.FileHelpers))
 
     Serializer--> OutParser((OutParser))
+
+    Serializer--> BinaryBundle((BinaryBundle))
 
     SignalR--> TypedSignalR.Client((TypedSignalR.Client))
 

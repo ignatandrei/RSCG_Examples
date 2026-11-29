@@ -1,0 +1,31 @@
+{
+  "generator": {
+    "name": "BinaryBundle",
+    "nuget": [
+      "https://www.nuget.org/packages/BinaryBundle/"
+    ],
+    "link": "https://github.com/AntonBergaker/BinaryBundle",
+    "author": "Anton Bergaker",
+    "source": "https://github.com/AntonBergaker/BinaryBundle"
+  },
+  "data": {
+    "goodFor": [
+      "Generating efficient binary serialization and deserialization methods for classes and structs"
+    ],
+    "csprojDemo": "Serializer.csproj",
+    "csFiles": [
+      "Program.cs",
+      "Person.cs"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      ""
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

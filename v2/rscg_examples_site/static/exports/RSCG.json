@@ -2433,6 +2433,14 @@
       "Source": "https://github.com/dotnetbrightener/dotnet-brightener-framework",
       "Category": "Mapper",
       "AddedOn": "2026-11-14T00:00:00"
+    },
+    {
+      "Name": "BinaryBundle",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/BinaryBundle",
+      "NuGet": "https://www.nuget.org/packages/BinaryBundle/",
+      "Source": "https://github.com/AntonBergaker/BinaryBundle",
+      "Category": "Serializer",
+      "AddedOn": "2026-11-16T00:00:00"
     }
   ]
 }
