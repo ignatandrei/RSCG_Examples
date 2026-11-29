@@ -49,7 +49,7 @@ DevSource Team
 ## Original Readme
 :::note
 
-# DevSource.ObjectMapping
+### DevSource.ObjectMapping
 
 ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)
 ![Source Generator](https://img.shields.io/badge/Roslyn-Source%20Generator-007ACC)
@@ -59,13 +59,13 @@ DevSource Team
 
 It aims to deliver mapping performance close to handwritten code while keeping mappings deterministic, debuggable, and compile-time safe.
 
-## Overview
+###### Overview
 
 If you want the ergonomics of a mapper without the runtime black box, this library is built for that trade-off.
 
 `DevSource.ObjectMapping` generates mapping code at compile time, keeps the API minimal, and favors explicit conventions over hidden runtime behavior.
 
-## Why
+###### Why
 
 Traditional mappers often trade performance and clarity for convenience. `DevSource.ObjectMapping` takes a different path:
 
@@ -74,14 +74,14 @@ Traditional mappers often trade performance and clarity for convenience. `DevSou
 - compile-time validation for incompatible mappings
 - generated code that is easy to inspect and debug
 
-## AI Integration
+###### AI Integration
 - See `/mcp` for AI usage instructions.
 
-## Installation
+###### Installation
 
 The repository currently uses the runtime package plus the source generator as an analyzer reference.
 
-### Project reference setup
+######### Project reference setup
 
 ```xml
 <ItemGroup>
@@ -95,13 +95,13 @@ The repository currently uses the runtime package plus the source generator as a
 </ItemGroup>
 ```
 
-### Basic usage flow
+######### Basic usage flow
 
 1. Implement `IMapTo<TDestination>` on the source type.
 2. Build the project.
 3. Call the generated extension method for the target shape.
 
-## Core idea
+###### Core idea
 
 Define the mapping contract in the source type:
 
@@ -133,14 +133,14 @@ var enumerable = query.ToEnumerableOfUserDto();
 var collection = query.ToCollectionOfUserDto();
 ```
 
-## Design Goals
+###### Design Goals
 
 - predictable conventions instead of runtime guessing
 - compile-time diagnostics instead of runtime surprises
 - generated code that is close to handwritten mapping
 - performance that tracks manual implementations as closely as possible
 
-## Features
+###### Features
 
 - one-way mapping via `IMapTo<TDestination>`
 - exact-match property mapping
@@ -153,7 +153,7 @@ var collection = query.ToCollectionOfUserDto();
 - nullability-aware mapping behavior
 - partial-hook customization support in the generator pipeline
 
-## Quick Example
+###### Quick Example
 
 ```csharp
 public class User : IMapTo<UserDto>
@@ -183,7 +183,7 @@ public class AddressDto
 var dto = user.ToUserDto();
 ```
 
-## Example: Nested Mapping
+###### Example: Nested Mapping
 
 ```csharp
 public class Address : IMapTo<AddressDto>
@@ -213,7 +213,7 @@ public class UserWithAddressDto
 var dto = user.ToUserWithAddressDto();
 ```
 
-## Example: Dictionary Mapping
+###### Example: Dictionary Mapping
 
 ```csharp
 public class Product : IMapTo<ProductDto>
@@ -239,7 +239,7 @@ public class CatalogDto
 }
 ```
 
-## Example: Root Collection Mapping
+###### Example: Root Collection Mapping
 
 ```csharp
 public class User : IMapTo<UserDto>
@@ -280,7 +280,7 @@ Rules for root collection mapping:
 - the source collection element must map to the target element via `IMapTo<T>` or the existing DTO naming convention
 - if zero compatible collections are found, or more than one is found, generation fails with diagnostics
 
-## Example: Flattening Convention
+###### Example: Flattening Convention
 
 ```csharp
 public class CustomerInfo
@@ -309,7 +309,7 @@ Generated behavior includes:
 - `Customer.Email -> CustomerEmail`
 - direct property matches still take precedence over flattening
 
-## What You Get
+###### What You Get
 
 - generated extension methods for a clean call site
 - compile-time validation when mappings drift
@@ -317,7 +317,7 @@ Generated behavior includes:
 - support for common real-world graphs such as nested objects, lists, and dictionaries
 - support for root collection projections when the source is a query/command object that wraps a single collection
 
-## Limitations
+###### Limitations
 
 - mappings are intentionally one-way and convention-driven
 - property matching remains strict and case-sensitive
@@ -326,7 +326,7 @@ Generated behavior includes:
 - root collection mapping requires exactly one compatible public collection on the source type
 - partial-hook customization exists in the generator pipeline, but should be treated carefully until its end-to-end behavior is fully validated in production-style scenarios
 
-## Benchmarks
+###### Benchmarks
 
 The project includes benchmark comparisons against handwritten mapping, `Mapster`, and `AutoMapper`.
 High-level takeaway:
@@ -341,7 +341,7 @@ Benchmark source:
 
 - `benchmark/DevSource.ObjectMapping.Benchmarks/BenchmarkDotNet.Artifacts/results/DevSource.ObjectMapping.Benchmarks.MappingBenchmark-report-github.md`
 
-### Results
+######### Results
 ```
 | Method                                | Mean       | Error     | StdDev    | Median     | Ratio | RatioSD | Gen0   | Gen1   | Allocated | Alloc Ratio |
 |-------------------------------------- |-----------:|----------:|----------:|-----------:|------:|--------:|-------:|-------:|----------:|------------:|
@@ -383,7 +383,7 @@ Benchmark source:
 | AutoMapper_Combined                   | 123.211 ns | 0.6699 ns | 0.6266 ns | 123.376 ns | 27.37 |    0.31 | 0.0548 |      - |     688 B |       17.20 |
 ```
 
-## Samples
+###### Samples
 
 Runnable samples are available under `samples/` for:
 
@@ -393,7 +393,7 @@ Runnable samples are available under `samples/` for:
 - flattening conventions
 - customization scenarios
 
-## Repository Layout
+###### Repository Layout
 
 - `src/DevSource.ObjectMapping` - runtime contract surface
 - `src/DevSource.ObjectMapping.SourceGenerator` - Roslyn generator implementation
@@ -401,7 +401,7 @@ Runnable samples are available under `samples/` for:
 - `samples/` - runnable usage examples
 - `benchmark/` - BenchmarkDotNet comparison suite
 
-## Status
+###### Status
 
 The library already covers the main mapping scenarios expected from a compile-time mapper and shows benchmark results consistent with its design goals.
 
