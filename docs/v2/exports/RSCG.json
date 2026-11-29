@@ -2385,6 +2385,46 @@
       "Source": "https://github.com/sanelli/Mappa",
       "Category": "Mapper",
       "AddedOn": "2026-10-03T00:00:00"
+    },
+    {
+      "Name": "RSCG_Sql",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/RSCG_Sql",
+      "NuGet": "https://www.nuget.org/packages/RSCG_Sql/",
+      "Source": "https://github.com/ignatandrei/RSCG_Sql",
+      "Category": "FilesToCode",
+      "AddedOn": "2026-11-09T00:00:00"
+    },
+    {
+      "Name": "Zomp.MethodCloning.Variants",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Zomp.MethodCloning.Variants",
+      "NuGet": "https://www.nuget.org/packages/Zomp.MethodCloning.Variants/",
+      "Source": "https://github.com/zompinc/method-cloning",
+      "Category": "Templating",
+      "AddedOn": "2026-11-10T00:00:00"
+    },
+    {
+      "Name": "Disposify",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Disposify",
+      "NuGet": "https://www.nuget.org/packages/Disposify/",
+      "Source": "https://github.com/ruccho/Disposify",
+      "Category": "Disposer",
+      "AddedOn": "2026-11-11T00:00:00"
+    },
+    {
+      "Name": "OutParser",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/OutParser",
+      "NuGet": "https://www.nuget.org/packages/OutParser/",
+      "Source": "https://github.com/AntonBergaker/OutParser",
+      "Category": "Serializer",
+      "AddedOn": "2026-11-12T00:00:00"
+    },
+    {
+      "Name": "DapperFluentMap",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/DapperFluentMap",
+      "NuGet": "https://www.nuget.org/packages/FluentMap.Generators/",
+      "Source": "https://github.com/rodri-oliveira-dev/Dapper-FluentMap",
+      "Category": "Mapper",
+      "AddedOn": "2026-11-13T00:00:00"
     }
   ]
 }
