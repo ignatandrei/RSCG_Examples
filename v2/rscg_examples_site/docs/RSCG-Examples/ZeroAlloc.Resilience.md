@@ -49,7 +49,7 @@ Marcel Roozekrans
 ## Original Readme
 :::note
 
-# ZeroAlloc.Resilience
+### ZeroAlloc.Resilience
 
 [![NuGet](https://img.shields.io/nuget/v/ZeroAlloc.Resilience.svg)](https://www.nuget.org/packages/ZeroAlloc.Resilience)
 [![Build](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience/actions/workflows/ci.yml/badge.svg)](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience/actions/workflows/ci.yml)
@@ -60,14 +60,14 @@ Marcel Roozekrans
 
 Retry, timeout, rate limiting and circuit breaking for .NET, declared as attributes on an interface and compiled into a proxy: a source-generated alternative to Polly with no allocation on the happy path.
 
-## Why ZeroAlloc.Resilience
+###### Why ZeroAlloc.Resilience
 
 - **0 B per successful call** through `[Retry]` and `[CircuitBreaker]`, asserted by tests on every run. Polly v8 allocates a 64 B `ResilienceContext` per call.
 - **20× and 23× faster than Polly v8** on the retry and circuit-breaker happy paths, and 7.7× faster with all four policies stacked, measured in the same run.
 - **Works under NativeAOT and trimming.** The proxy is plain generated code with no reflection, published as a NativeAOT app in CI.
 - **Mistakes surface at compile time.** A misspelled fallback, an invalid attribute value or a timeout on a method without a `CancellationToken` is a compiler diagnostic.
 
-## Install
+###### Install
 
 ```bash
 dotnet add package ZeroAlloc.Resilience
@@ -76,7 +76,7 @@ dotnet add package Microsoft.Extensions.DependencyInjection
 
 Targets .NET 10 and .NET 11. The generated `Add\{Name}\}Resilience` registration methods appear when the project references `Microsoft.Extensions.DependencyInjection.Abstractions`, which ASP.NET Core and generic-host apps already do; the package does not bring it. The second command adds the container the quick start below uses, and the abstractions with it.
 
-## Quick start
+###### Quick start
 
 ```csharp
 using Microsoft.Extensions.DependencyInjection;
@@ -110,7 +110,7 @@ public sealed class FlakyWeatherClient : IWeatherClient
 
 The first two calls throw, the proxy retries, and the caller only sees the result. Callers inject `IWeatherClient` as usual.
 
-## What you get
+###### What you get
 
 - **Retry** with exponential backoff, jitter, a per-attempt timeout and a cap on the delay.
 - **Timeout** over the whole operation, retries and backoff included.
@@ -123,7 +123,7 @@ The first two calls throw, the proxy retries, and the caller only sees the resul
 - **One-line DI registration** through a generated `Add{Service}Resilience<TImpl>()` extension.
 - **Compile-time diagnostics** ZR0001–ZR0015: [the full list](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience/blob/main/docs/index.md#diagnostics). Every attribute property: [attribute reference](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience/blob/main/docs/attributes.md).
 
-## Performance
+###### Performance
 
 Against Polly.Core 8.8.0 on .NET 10.0.13, measured 2026-10-21. Allocations are exact; speed is a same-run ratio.
 
@@ -135,7 +135,7 @@ Against Polly.Core 8.8.0 on .NET 10.0.13, measured 2026-10-21. Allocations are e
 
 With all policies stacked, the 144 B is the linked `CancellationTokenSource` and timer that `[Timeout]` needs; without `[Timeout]` the proxy allocates nothing. Polly walks a delegate chain per call; ZA emits one method with the policy checks inline. Failure paths, an open circuit and the full method: [docs/performance.md](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience/blob/main/docs/performance.md).
 
-## Learn more
+###### Learn more
 
 - Documentation: [resilience.zeroalloc.net](https://resilience.zeroalloc.net)
 - [Getting started](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience/blob/main/docs/getting-started.md), [execution order](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience/blob/main/docs/core-concepts/execution-order.md), [Result return types](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience/blob/main/docs/guides/result-return-types.md) and [migrating to 4.0](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience/blob/main/docs/guides/migrating-to-v4.md)

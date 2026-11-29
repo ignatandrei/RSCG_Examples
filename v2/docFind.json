@@ -1834,5 +1834,11 @@
     "category": "Mapper",
     "href": "/RSCG_Examples/v2/docs/DevSource.ObjectMapping/",
     "body": "DevSourceObjectMapping is an object mapping library for .NET that aims to replace the traditional AutoMapper, eliminating the use of Reflection in favor of Source Generators (Roslyn)."
+  },
+  {
+    "title": "ZeroAlloc.Resilience",
+    "category": "AOP",
+    "href": "/RSCG_Examples/v2/docs/ZeroAlloc.Resilience/",
+    "body": "Source-generated, zero-allocation resilience policies for .NET. Add [Retry], [Timeout], [RateLimit], and [CircuitBreaker] to an interface; the generator emits a proxy composing all policies in declaration order. AOT-safe."
   }
 ]

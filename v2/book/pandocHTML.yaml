@@ -320,6 +320,7 @@ input-files:
 - examples/DotNetBrightener.Mapper.html
 - examples/BinaryBundle.html
 - examples/DevSource.ObjectMapping.html
+- examples/ZeroAlloc.Resilience.html
 
 # or you may use input-file: with a single value
 # defaults:
