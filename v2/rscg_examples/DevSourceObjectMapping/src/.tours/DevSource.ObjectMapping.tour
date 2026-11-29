@@ -1,0 +1,48 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "DevSource.ObjectMapping",
+  "steps": 
+  [
+    {
+      "file": "DevSourceObjectMappingDemo/DevSourceObjectMappingDemo.csproj",
+      "description": "First, we add Nuget  [DevSource.ObjectMapping](https://www.nuget.org/packages/DevSource.ObjectMapping/) in csproj  ",
+      "pattern": "DevSource.ObjectMapping"
+    }
+
+        ,{
+        "file": "DevSourceObjectMappingDemo/PersonDto.cs",
+        "description": "File PersonDto.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "DevSourceObjectMappingDemo/Person.cs",
+        "description": "File Person.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "DevSourceObjectMappingDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project DevSourceObjectMappingDemo/DevSourceObjectMappingDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "DevSourceObjectMappingDemo/obj/GX/DevSource.ObjectMapping.SourceGenerator/DevSource.ObjectMapping.SourceGenerator.MappingGenerator/PersonToPersonDto.g.cs",
+        "description": "Generated File 2  from 2 : PersonToPersonDto.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "DevSourceObjectMappingDemo/obj/GX/DevSource.ObjectMapping.SourceGenerator/DevSource.ObjectMapping.SourceGenerator.MappingGenerator/AddressToAddressDto.g.cs",
+        "description": "Generated File 1  from 2 : AddressToAddressDto.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

@@ -1,0 +1,1 @@
+DevSourceObjectMapping is an object mapping library for .NET that aims to replace the traditional AutoMapper, eliminating the use of Reflection in favor of Source Generators (Roslyn).
