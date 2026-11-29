@@ -317,6 +317,7 @@ input-files:
 - examples/Disposify.html
 - examples/OutParser.html
 - examples/DapperFluentMap.html
+- examples/DotNetBrightener.Mapper.html
 
 # or you may use input-file: with a single value
 # defaults:
