@@ -1822,5 +1822,11 @@
     "category": "Mapper",
     "href": "/RSCG_Examples/v2/docs/DotNetBrightener.Mapper/",
     "body": "DotNetBrightener.Mapper is a compile-time DTO and projection generator. It generates source constructors, LINQ projection expressions, and optional reverse mapping from a MappingTarget source type.\r\n"
+  },
+  {
+    "title": "BinaryBundle",
+    "category": "Serializer",
+    "href": "/RSCG_Examples/v2/docs/BinaryBundle/",
+    "body": "Source generator for binary serialization for structs and classes."
   }
 ]
