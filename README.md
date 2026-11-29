@@ -1,10 +1,10 @@
-# RSCG - 307 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
+# RSCG - 308 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
 
-The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 307 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
+The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 308 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
 
 This system serves as both a learning resource for .NET developers interested in source generators and an automated pipeline for maintaining up-to-date documentation about the RSCG ecosystem
 
-## Latest Update : 2026-11-17 => 17 November 2026
+## Latest Update : 2026-11-18 => 18 November 2026
 
 If you want to see examples with code, please click  ***[List V2](https://ignatandrei.github.io/RSCG_Examples/v2/docs/List-of-RSCG)***
 
@@ -24,8 +24,30 @@ If you want to be notified each time I add a new RSCG example , please click htt
 
 ## Content 
 
-Those are the 307 Roslyn Source Code Generators that I have tested you can see and download source code example.
+Those are the 308 Roslyn Source Code Generators that I have tested you can see and download source code example.
 ( including 16 from Microsoft )
+### 308. [Synthetix](https://ignatandrei.github.io/RSCG_Examples/v2/docs/Synthetix) , in the [Mapper](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#mapper) category 
+
+Generated on : 2026-11-18 => 18 November 2026
+
+<details>
+  <summary>Expand</summary>
+
+
+
+Author: Nertti Technologies
+
+A compile-time, source-generated object-to-object mapper for .NET. As fast as hand-written code, AOT friendly, with an auditable, drift-checked mapping manifest. 
+
+Nuget: [https://www.nuget.org/packages/Synthetix/](https://www.nuget.org/packages/Synthetix/) 
+
+
+Link: [https://ignatandrei.github.io/RSCG_Examples/v2/docs/Synthetix](https://ignatandrei.github.io/RSCG_Examples/v2/docs/Synthetix)
+
+Source: [https://github.com/Nertti-Technologies/Synthetix](https://github.com/Nertti-Technologies/Synthetix)
+
+</details>
+
 ### 307. [ZeroAlloc.Resilience](https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Resilience) , in the [AOP](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#aop) category 
 
 Generated on : 2026-11-17 => 17 November 2026

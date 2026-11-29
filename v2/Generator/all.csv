@@ -306,3 +306,4 @@ Nr,Key,Source,Category
 305,BinaryBundle, https://github.com/AntonBergaker/BinaryBundle,Serializer
 306,DevSourceObjectMapping, https://github.com/Devsourceio/devsource-object-mapping,Mapper
 307,ZeroAlloc.Resilience, https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience,AOP
+308,Synthetix, https://github.com/Nertti-Technologies/Synthetix,Mapper

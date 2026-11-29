@@ -1,0 +1,66 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "Synthetix",
+  "steps": 
+  [
+    {
+      "file": "SynthetixDemo/SynthetixDemo.csproj",
+      "description": "First, we add Nuget  [Synthetix](https://www.nuget.org/packages/Synthetix/) in csproj  ",
+      "pattern": "Synthetix"
+    }
+
+        ,{
+        "file": "SynthetixDemo/PersonMapper.cs",
+        "description": "File PersonMapper.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "SynthetixDemo/Models.cs",
+        "description": "File Models.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "SynthetixDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project SynthetixDemo/SynthetixDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "SynthetixDemo/obj/GX/Synthetix.Generator/Synthetix.SynthetixGenerator/Synthetix.Attributes.g.cs",
+        "description": "Generated File 5  from 5 : Synthetix.Attributes.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SynthetixDemo/obj/GX/Synthetix.Generator/Synthetix.SynthetixGenerator/PersonMapper.Manifest.g.cs",
+        "description": "Generated File 4  from 5 : PersonMapper.Manifest.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SynthetixDemo/obj/GX/Synthetix.Generator/Synthetix.SynthetixGenerator/PersonMapper.g.cs",
+        "description": "Generated File 3  from 5 : PersonMapper.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SynthetixDemo/obj/GX/Synthetix.Generator/Synthetix.SynthetixGenerator/OrderMapper.Manifest.g.cs",
+        "description": "Generated File 2  from 5 : OrderMapper.Manifest.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SynthetixDemo/obj/GX/Synthetix.Generator/Synthetix.SynthetixGenerator/OrderMapper.g.cs",
+        "description": "Generated File 1  from 5 : OrderMapper.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}
