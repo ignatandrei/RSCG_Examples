@@ -1,10 +1,10 @@
-# RSCG - 306 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
+# RSCG - 307 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
 
-The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 306 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
+The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 307 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
 
 This system serves as both a learning resource for .NET developers interested in source generators and an automated pipeline for maintaining up-to-date documentation about the RSCG ecosystem
 
-## Latest Update : 2026-11-16 => 16 November 2026
+## Latest Update : 2026-11-29 => 29 November 2026
 
 If you want to see examples with code, please click  ***[List V2](https://ignatandrei.github.io/RSCG_Examples/v2/docs/List-of-RSCG)***
 
@@ -24,8 +24,30 @@ If you want to be notified each time I add a new RSCG example , please click htt
 
 ## Content 
 
-Those are the 306 Roslyn Source Code Generators that I have tested you can see and download source code example.
+Those are the 307 Roslyn Source Code Generators that I have tested you can see and download source code example.
 ( including 16 from Microsoft )
+### 307. [ZeroAlloc.Resilience](https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Resilience) , in the [AOP](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#aop) category 
+
+Generated on : 2026-11-29 => 29 November 2026
+
+<details>
+  <summary>Expand</summary>
+
+
+
+Author: Marcel Roozekrans
+
+Source-generated, zero-allocation resilience policies for .NET. Add [Retry], [Timeout], [RateLimit], and [CircuitBreaker] to an interface; the generator emits a proxy composing all policies in declaration order. AOT-safe. 
+
+Nuget: [https://www.nuget.org/packages/ZeroAlloc.Resilience/](https://www.nuget.org/packages/ZeroAlloc.Resilience/) 
+
+
+Link: [https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Resilience](https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Resilience)
+
+Source: [https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience](https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience)
+
+</details>
+
 ### 306. [DevSource.ObjectMapping](https://ignatandrei.github.io/RSCG_Examples/v2/docs/DevSource.ObjectMapping) , in the [Mapper](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#mapper) category 
 
 Generated on : 2026-11-16 => 16 November 2026

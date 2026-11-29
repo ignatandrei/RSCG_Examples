@@ -7,9 +7,9 @@ slug: /List-of-RSCG
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 
-## 306 RSCG with examples in descending chronological order
+## 307 RSCG with examples in descending chronological order
 
-This is the list of 306 ( 16 from Microsoft) RSCG with examples 
+This is the list of 307 ( 16 from Microsoft) RSCG with examples 
 
 [See by category](/docs/rscg-examples) [See as json](/exports/RSCG.json) [See as Excel](/exports/RSCG.xlsx)
 
@@ -20,6 +20,7 @@ This is the list of 306 ( 16 from Microsoft) RSCG with examples
 
 | No        | Name  | Date | Category |
 | --------- | ----- | ---- | -------- |  
+|307| [ZeroAlloc.Resilience by Marcel Roozekrans ](/docs/ZeroAlloc.Resilience)|2026-11-29 => 29 November 2026 | [AOP](/docs/Categories/AOP) |
 |306| [DevSource.ObjectMapping by DevSource Team ](/docs/DevSource.ObjectMapping)|2026-11-16 => 16 November 2026 | [Mapper](/docs/Categories/Mapper) |
 |305| [BinaryBundle by Anton Bergaker ](/docs/BinaryBundle)|2026-11-15 => 15 November 2026 | [Serializer](/docs/Categories/Serializer) |
 |304| [DotNetBrightener.Mapper by Vampire Coder ](/docs/DotNetBrightener.Mapper)|2026-11-14 => 14 November 2026 | [Mapper](/docs/Categories/Mapper) |

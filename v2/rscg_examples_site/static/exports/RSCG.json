@@ -2449,6 +2449,14 @@
       "Source": "https://github.com/Devsourceio/devsource-object-mapping",
       "Category": "Mapper",
       "AddedOn": "2026-11-16T00:00:00"
+    },
+    {
+      "Name": "ZeroAlloc.Resilience",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Resilience",
+      "NuGet": "https://www.nuget.org/packages/ZeroAlloc.Resilience/",
+      "Source": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience",
+      "Category": "AOP",
+      "AddedOn": "2026-11-29T00:00:00"
     }
   ]
 }
