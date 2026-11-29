@@ -1,0 +1,42 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "DotNetBrightener.Mapper",
+  "steps": 
+  [
+    {
+      "file": "MapperDemo/MapperDemo.csproj",
+      "description": "First, we add Nuget  [DotNetBrightener.Mapper](https://www.nuget.org/packages/DotNetBrightener.Mapper/) in csproj  ",
+      "pattern": "DotNetBrightener.Mapper"
+    }
+
+        ,{
+        "file": "MapperDemo/PersonDto.cs",
+        "description": "File PersonDto.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "MapperDemo/Person.cs",
+        "description": "File Person.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "MapperDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project MapperDemo/MapperDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "MapperDemo/obj/GX/DotNetBrightener.Mapper/DotNetBrightener.Mapper.Generators.MappingTargetGenerators.TargetGenerator/MapperDemo.PersonDto.g.cs",
+        "description": "Generated File 1  from 1 : MapperDemo.PersonDto.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

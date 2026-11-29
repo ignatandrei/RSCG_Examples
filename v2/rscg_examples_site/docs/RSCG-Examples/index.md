@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 303 RSCG list by category
-description: 303 RSCG list by category
+title: 304 RSCG list by category
+description: 304 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -1350,7 +1350,7 @@ import DocCardList from '@theme/DocCardList';
 ## Mapper 
 <details>
     
-  <summary>Expand Mapper =>examples:14</summary>
+  <summary>Expand Mapper =>examples:15</summary>
         
 
 
@@ -1420,6 +1420,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [DapperFluentMap](/docs/DapperFluentMap)
+
+        
+
+
+[DotNetBrightener.Mapper](/docs/DotNetBrightener.Mapper)
 
 </details>
     
@@ -2341,6 +2346,8 @@ flowchart LR;
     Mapper--> Mappa.Generator((Mappa.Generator))
 
     Mapper--> DapperFluentMap((DapperFluentMap))
+
+    Mapper--> DotNetBrightener.Mapper((DotNetBrightener.Mapper))
 
     MCP--> RSCG_MCP2OpenAPI((RSCG_MCP2OpenAPI))
 
