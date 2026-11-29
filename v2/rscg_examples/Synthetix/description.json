@@ -1,0 +1,22 @@
+{
+   "generator":{
+      "name":"Synthetix",
+      "nuget":[
+         "https://www.nuget.org/packages/Synthetix/"
+      ],
+      "link":"https://github.com/Nertti-Technologies/Synthetix",
+      "author":"Nertti Technologies",
+      "source":"https://github.com/Nertti-Technologies/Synthetix"
+   },
+   "data":{
+      "goodFor":["Generating audited object-to-object mapping code"],
+      "csprojDemo":"SynthetixDemo.csproj",
+      "csFiles":["Program.cs","Models.cs","PersonMapper.cs"],
+      "excludeDirectoryGenerated":[""],
+      "includeAdditionalFiles":[""]
+   },
+   "links":{
+      "blog":"",
+      "video":""
+   }
+}

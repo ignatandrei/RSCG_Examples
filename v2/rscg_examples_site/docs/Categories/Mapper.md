@@ -1,6 +1,6 @@
 <h1>Mapper</h1>
 
-Number RSCG: 16
+Number RSCG: 17
 
         1 [AutoDTO](/docs/AutoDTO) [![Nuget](https://img.shields.io/nuget/dt/AutoDTO?label=AutoDTO)](https://www.nuget.org/packages/AutoDTO/) ![GitHub Repo stars](https://img.shields.io/github/stars/Ohorodnikov/AutoDto?style=social) 2023-08-24
     
@@ -33,4 +33,6 @@ Number RSCG: 16
         15 [Najlot.Map.SourceGenerator](/docs/Najlot.Map.SourceGenerator) [![Nuget](https://img.shields.io/nuget/dt/Najlot.Map.SourceGenerator?label=Najlot.Map.SourceGenerator)](https://www.nuget.org/packages/Najlot.Map.SourceGenerator/) ![GitHub Repo stars](https://img.shields.io/github/stars/najlot/Map?style=social) 2026-08-29
     
         16 [NextGenMapper](/docs/NextGenMapper) [![Nuget](https://img.shields.io/nuget/dt/NextGenMapper?label=NextGenMapper)](https://www.nuget.org/packages/NextGenMapper/) ![GitHub Repo stars](https://img.shields.io/github/stars/DedAnton/NextGenMapper?style=social) 2023-08-16
+    
+        17 [Synthetix](/docs/Synthetix) [![Nuget](https://img.shields.io/nuget/dt/Synthetix?label=Synthetix)](https://www.nuget.org/packages/Synthetix/) ![GitHub Repo stars](https://img.shields.io/github/stars/Nertti-Technologies/Synthetix?style=social) 2026-11-18
         

@@ -2457,6 +2457,14 @@
       "Source": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience",
       "Category": "AOP",
       "AddedOn": "2026-11-17T00:00:00"
+    },
+    {
+      "Name": "Synthetix",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Synthetix",
+      "NuGet": "https://www.nuget.org/packages/Synthetix/",
+      "Source": "https://github.com/Nertti-Technologies/Synthetix",
+      "Category": "Mapper",
+      "AddedOn": "2026-11-18T00:00:00"
     }
   ]
 }
