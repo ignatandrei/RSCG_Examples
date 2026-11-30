@@ -307,3 +307,4 @@ Nr,Key,Source,Category
 306,DevSourceObjectMapping, https://github.com/Devsourceio/devsource-object-mapping,Mapper
 307,ZeroAlloc.Resilience, https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience,AOP
 308,Synthetix, https://github.com/Nertti-Technologies/Synthetix,Mapper
+309,VoloGen, https://github.com/OleksandrTsvirkun/VoloGen,EnhancementClass

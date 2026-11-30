@@ -1846,5 +1846,11 @@
     "category": "Mapper",
     "href": "/RSCG_Examples/v2/docs/Synthetix/",
     "body": "A compile-time, source-generated object-to-object mapper for .NET. As fast as hand-written code, AOT friendly, with an auditable, drift-checked mapping manifest."
+  },
+  {
+    "title": "VoloGen",
+    "category": "EnhancementClass",
+    "href": "/RSCG_Examples/v2/docs/VoloGen/",
+    "body": "Annotate a partial type with [AutoParsable] to generate IParsable of T, ISpanParsable of T, and optional IUtf8SpanParsable of T implementations."
   }
 ]

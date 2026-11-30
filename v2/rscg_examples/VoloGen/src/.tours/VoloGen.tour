@@ -1,0 +1,30 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "VoloGen",
+  "steps": 
+  [
+    {
+      "file": "VoloGenDemo/VoloGenDemo.csproj",
+      "description": "First, we add Nuget  [VoloGen.Parsable](https://www.nuget.org/packages/VoloGen.Parsable/) in csproj  ",
+      "pattern": "VoloGen.Parsable"
+    }
+
+        ,{
+        "file": "VoloGenDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project VoloGenDemo/VoloGenDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "VoloGenDemo/obj/GX/VoloGen.Parsable.Generator/VoloGen.Parsable.ParsableGenerator/Temperature.Parsable.g.cs",
+        "description": "Generated File 1  from 1 : Temperature.Parsable.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

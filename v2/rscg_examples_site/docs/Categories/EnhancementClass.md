@@ -1,6 +1,6 @@
 <h1>EnhancementClass</h1>
 
-Number RSCG: 33
+Number RSCG: 34
 
         1 [AOP.Logging.SourceGenerator](/docs/AOP.Logging.SourceGenerator) [![Nuget](https://img.shields.io/nuget/dt/AOP.Logging.SourceGenerator?label=AOP.Logging.SourceGenerator)](https://www.nuget.org/packages/AOP.Logging.SourceGenerator/) ![GitHub Repo stars](https://img.shields.io/github/stars/dborgards/aop.logging.net?style=social) 2026-08-30
     
@@ -67,4 +67,6 @@ Number RSCG: 33
         32 [ThisClass](/docs/ThisClass) [![Nuget](https://img.shields.io/nuget/dt/ThisClass?label=ThisClass)](https://www.nuget.org/packages/ThisClass/) ![GitHub Repo stars](https://img.shields.io/github/stars/trympet/ThisClass?style=social) 2024-04-19
     
         33 [TrimItEasy](/docs/TrimItEasy) [![Nuget](https://img.shields.io/nuget/dt/TrimItEasy?label=TrimItEasy)](https://www.nuget.org/packages/TrimItEasy/) ![GitHub Repo stars](https://img.shields.io/github/stars/phongnguyend/TrimItEasy?style=social) 2026-08-28
+    
+        34 [VoloGen](/docs/VoloGen) [![Nuget](https://img.shields.io/nuget/dt/VoloGen.Parsable?label=VoloGen.Parsable)](https://www.nuget.org/packages/VoloGen.Parsable/)[![Nuget](https://img.shields.io/nuget/dt/VoloGen.Parsable.Generator?label=VoloGen.Parsable.Generator)](https://www.nuget.org/packages/VoloGen.Parsable.Generator/) ![GitHub Repo stars](https://img.shields.io/github/stars/OleksandrTsvirkun/VoloGen?style=social) 2026-11-19
         

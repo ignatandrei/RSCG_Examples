@@ -1,0 +1,32 @@
+{
+  "generator": {
+    "name": "VoloGen",
+    "nuget": [
+      "https://www.nuget.org/packages/VoloGen.Parsable/",
+      "https://www.nuget.org/packages/VoloGen.Parsable.Generator/"
+    ],
+    "link": "https://oleksandrtsvirkun.github.io/VoloGen/",
+    "author": "Oleksandr Tsvirkun",
+    "source": "https://github.com/OleksandrTsvirkun/VoloGen"
+  },
+  "data": {
+    "goodFor": [
+      "Generate standard parsing overloads and interfaces from one TryParse implementation",
+      "Reduce boilerplate while keeping parsing logic under your control"
+    ],
+    "csprojDemo": "VoloGenDemo.csproj",
+    "csFiles": [
+      "Program.cs"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      ""
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}
