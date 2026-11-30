@@ -1,6 +1,6 @@
 # Just later
 
-## Latest Update : 2026-11-21 => 21 November 2026
+## Latest Update : 2026-11-30 => 30 November 2026
 
 
 

@@ -2489,6 +2489,14 @@
       "Source": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation",
       "Category": "Validator",
       "AddedOn": "2026-11-21T00:00:00"
+    },
+    {
+      "Name": "Incursa.Generators",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Incursa.Generators",
+      "NuGet": "https://www.nuget.org/packages/Incursa.Generators/",
+      "Source": "https://github.com/incursa/generators",
+      "Category": "EnhancementClass",
+      "AddedOn": "2026-11-30T00:00:00"
     }
   ]
 }

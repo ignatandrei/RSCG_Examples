@@ -1,0 +1,1 @@
+Roslyn source generators for strongly typed identifiers, enums, DTOs, and value objects from JSON or XML definitions.
