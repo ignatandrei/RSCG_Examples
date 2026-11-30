@@ -26,7 +26,7 @@ import SameCategory from '../Categories/_PrimitiveEnhancementClass.mdx';
 
 Name: **VoloGen**
 
-Marker attribute for the VoloGen parsable source generator. Annotate a partial type with [AutoParsable] to generate IParsable<T>, ISpanParsable<T>, and optional IUtf8SpanParsable<T> implementations.
+Generate standard parsing overloads and interfaces from one TryParse implementation
 
 Author: Oleksandr Tsvirkun
 
