@@ -1887,7 +1887,13 @@
   {
     "ID": "Incursa.Generators",
     "Category": 5,
-    "dtStart": "2026-11-30T00:00:00",
+    "dtStart": "2026-11-22T00:00:00",
+    "show": true
+  },
+  {
+    "ID": "Hardcoded.NET",
+    "Category": 8,
+    "dtStart": "2026-12-23T00:00:00",
     "show": true
   }
 ]
