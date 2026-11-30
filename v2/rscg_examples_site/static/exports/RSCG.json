@@ -2473,6 +2473,14 @@
       "Source": "https://github.com/OleksandrTsvirkun/VoloGen",
       "Category": "EnhancementClass",
       "AddedOn": "2026-11-19T00:00:00"
+    },
+    {
+      "Name": "Splice",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Splice",
+      "NuGet": "https://www.nuget.org/packages/Splice/",
+      "Source": "https://github.com/Tyrrx/Splice",
+      "Category": "AOP",
+      "AddedOn": "2026-11-20T00:00:00"
     }
   ]
 }

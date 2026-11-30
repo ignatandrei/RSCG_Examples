@@ -1,0 +1,48 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "Splice",
+  "steps": 
+  [
+    {
+      "file": "SpliceDemo/SpliceDemo.csproj",
+      "description": "First, we add Nuget  [Splice](https://www.nuget.org/packages/Splice/) in csproj  ",
+      "pattern": "Splice"
+    }
+
+        ,{
+        "file": "SpliceDemo/PersonInterceptors.cs",
+        "description": "File PersonInterceptors.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "SpliceDemo/Person.cs",
+        "description": "File Person.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "SpliceDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project SpliceDemo/SpliceDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "SpliceDemo/obj/GX/Splice/Splice.InterceptorSourceGenerator/SpliceDemo.PersonInterceptors.InterceptFullName.g.cs",
+        "description": "Generated File 2  from 2 : SpliceDemo.PersonInterceptors.InterceptFullName.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SpliceDemo/obj/GX/Splice/Splice.InterceptorSourceGenerator/InterceptorAttribute.g.cs",
+        "description": "Generated File 1  from 2 : InterceptorAttribute.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

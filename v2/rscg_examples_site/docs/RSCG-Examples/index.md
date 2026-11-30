@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 309 RSCG list by category
-description: 309 RSCG list by category
+title: 310 RSCG list by category
+description: 310 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -37,7 +37,7 @@ import DocCardList from '@theme/DocCardList';
 ## AOP 
 <details>
     
-  <summary>Expand AOP =>examples:2</summary>
+  <summary>Expand AOP =>examples:3</summary>
         
 
 
@@ -47,6 +47,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [ZeroAlloc.Resilience](/docs/ZeroAlloc.Resilience)
+
+        
+
+
+[Splice](/docs/Splice)
 
 </details>
     
@@ -1903,6 +1908,8 @@ flowchart LR;
     AOP--> WhatIAmDoing((WhatIAmDoing))
 
     AOP--> ZeroAlloc.Resilience((ZeroAlloc.Resilience))
+
+    AOP--> Splice((Splice))
 
     API--> SkinnyControllersCommon((SkinnyControllersCommon))
 

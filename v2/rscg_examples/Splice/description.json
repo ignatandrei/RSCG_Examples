@@ -1,0 +1,26 @@
+{
+  "generator": {
+    "name": "Splice",
+    "nuget": [
+      "https://www.nuget.org/packages/Splice/"
+    ],
+    "link": "https://github.com/Tyrrx/Splice",
+    "author": "Tyrrx",
+    "source": "https://github.com/Tyrrx/Splice"
+  },
+  "data": {
+    "goodFor": [
+      "Intercept method calls at compile time using C# 14 interceptors"
+    ],
+    "csprojDemo": "SpliceDemo.csproj",
+    "csFiles": [
+      "Program.cs",
+      "Person.cs",
+      "PersonInterceptors.cs"
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}
