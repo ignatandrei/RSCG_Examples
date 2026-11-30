@@ -15,7 +15,7 @@
 
 ### The idea
 
-Every .NET interface like `IParsable<T>`, `IComparable<T>`, or `IEquatable<T>` demands multiple method signatures that ultimately delegate to the same core logic. Writing them by hand is tedious, error-prone, and produces hundreds of lines of boilerplate that obscure the real business rules.
+Every .NET interface like `IParsable\<T\>`, `IComparable\<T\>`, or `IEquatable\<T\>` demands multiple method signatures that ultimately delegate to the same core logic. Writing them by hand is tedious, error-prone, and produces hundreds of lines of boilerplate that obscure the real business rules.
 
 VoloGen flips this around:
 
@@ -30,9 +30,9 @@ VoloGen flips this around:
 │  static bool TryParse(...)    │  Parse(string, IFormatProvider?) │
 │                               │  Parse(ReadOnlySpan<char>, ...)  │
 │                               │  TryParse(string?, ...)          │
-│                               │  IParsable<T>.Parse(...)         │
-│                               │  ISpanParsable<T>.Parse(...)     │
-│                               │  IUtf8SpanParsable<T>.*(...)     │
+│                               │  IParsable\<T\>.Parse(...)         │
+│                               │  ISpanParsable\<T\>.Parse(...)     │
+│                               │  IUtf8SpanParsable\<T\>.*(...)     │
 └──────────────────────────────────────────────────────────────────┘
 ```
 
@@ -47,7 +47,7 @@ Each generator ships as an **independent NuGet package** — use only what you n
 | You implement | Generator produces |
 |---|---|
 | **One core method** with your business logic | All standard overloads delegating to it |
-| Nothing else | Interface implementations (`IParsable<T>`, `IFormattable`, etc.) |
+| Nothing else | Interface implementations (`IParsable\<T\>`, `IFormattable`, etc.) |
 | | Operators (`==`, `!=`, `<`, `>`, `<=`, `>=`) |
 | | Convenience overloads (string, span, UTF-8) |
 
@@ -71,10 +71,10 @@ The generator **never invents behavior** — every generated method is a thin wr
 
 | Package | Attribute | What you write | What gets generated |
 |---------|-----------|----------------|---------------------|
-| `VoloGen.Parsable` | `[AutoParsable]` | `TryParse(ReadOnlySpan<char>, ...)` | `Parse`, `TryParse` overloads, `IParsable<T>`, `ISpanParsable<T>`, opt. `IUtf8SpanParsable<T>` |
+| `VoloGen.Parsable` | `[AutoParsable]` | `TryParse(ReadOnlySpan<char>, ...)` | `Parse`, `TryParse` overloads, `IParsable\<T\>`, `ISpanParsable\<T\>`, opt. `IUtf8SpanParsable\<T\>` |
 | `VoloGen.Formattable` | `[AutoFormattable]` | `TryFormat(Span<char>, ...)` | `ToString`, `TryFormat` overloads, `IFormattable`, `ISpanFormattable`, opt. `IUtf8SpanFormattable` |
-| `VoloGen.Comparable` | `[AutoComparable]` | `static int Compare(T, T)` | `CompareTo` overloads, `IComparable<T>`, `IComparable`, all comparison operators |
-| `VoloGen.Equality` | `[AutoEquality]` | `static bool Equal(T, T)` + `GetHashCode()` | `Equals` overloads, `IEquatable<T>`, `==`/`!=` operators |
+| `VoloGen.Comparable` | `[AutoComparable]` | `static int Compare(T, T)` | `CompareTo` overloads, `IComparable\<T\>`, `IComparable`, all comparison operators |
+| `VoloGen.Equality` | `[AutoEquality]` | `static bool Equal(T, T)` + `GetHashCode()` | `Equals` overloads, `IEquatable\<T\>`, `==`/`!=` operators |
 
 ---
 
@@ -130,7 +130,7 @@ bool ok2 = Amount.TryParse("100", CultureInfo.InvariantCulture, out _); // true
 
 | You write | Generated |
 |---|---|
-| `static bool Equal(T left, T right)` | `bool Equals(T)` — `IEquatable<T>` |
+| `static bool Equal(T left, T right)` | `bool Equals(T)` — `IEquatable\<T\>` |
 | `override int GetHashCode()` | `override bool Equals(object?)` |
 | | `operator ==`, `operator !=` |
 
@@ -140,7 +140,7 @@ bool ok2 = Amount.TryParse("100", CultureInfo.InvariantCulture, out _); // true
 
 | You write | Generated |
 |---|---|
-| `static int Compare(T left, T right)` | `int CompareTo(T)` — `IComparable<T>` |
+| `static int Compare(T left, T right)` | `int CompareTo(T)` — `IComparable\<T\>` |
 | | `int IComparable.CompareTo(object?)` |
 | | `<`, `>`, `<=`, `>=`, `==`, `!=` operators |
 
@@ -152,7 +152,7 @@ bool ok2 = Amount.TryParse("100", CultureInfo.InvariantCulture, out _); // true
 | | `Parse(ReadOnlySpan<char>, IFormatProvider?)` |
 | | `TryParse(string?, IFormatProvider?, out T)` — accepts `null`; converts via `AsSpan()` |
 | | Providerless & spanless convenience overloads |
-| **Optional flag:** `ImplementUtf8 = true` | `IUtf8SpanParsable<T>` overloads |
+| **Optional flag:** `ImplementUtf8 = true` | `IUtf8SpanParsable\<T\>` overloads |
 | **Optional flag:** `ImplementExact = true` | `ParseExact` / `TryParseExact` overloads |
 | **Optional flag:** `ThrowOnNull = false` | Disables `ArgumentNullException` guard in `Parse(string s, ...)` overloads (default: `true`) |
 
