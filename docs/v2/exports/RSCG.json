@@ -2457,6 +2457,46 @@
       "Source": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience",
       "Category": "AOP",
       "AddedOn": "2026-11-17T00:00:00"
+    },
+    {
+      "Name": "Synthetix",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Synthetix",
+      "NuGet": "https://www.nuget.org/packages/Synthetix/",
+      "Source": "https://github.com/Nertti-Technologies/Synthetix",
+      "Category": "Mapper",
+      "AddedOn": "2026-11-18T00:00:00"
+    },
+    {
+      "Name": "VoloGen",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/VoloGen",
+      "NuGet": "https://www.nuget.org/packages/VoloGen.Parsable/",
+      "Source": "https://github.com/OleksandrTsvirkun/VoloGen",
+      "Category": "EnhancementClass",
+      "AddedOn": "2026-11-19T00:00:00"
+    },
+    {
+      "Name": "Splice",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Splice",
+      "NuGet": "https://www.nuget.org/packages/Splice/",
+      "Source": "https://github.com/Tyrrx/Splice",
+      "Category": "AOP",
+      "AddedOn": "2026-11-20T00:00:00"
+    },
+    {
+      "Name": "ZeroAlloc.Validation",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Validation",
+      "NuGet": "https://www.nuget.org/packages/ZeroAlloc.Validation/",
+      "Source": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation",
+      "Category": "Validator",
+      "AddedOn": "2026-11-21T00:00:00"
+    },
+    {
+      "Name": "Incursa.Generators",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Incursa.Generators",
+      "NuGet": "https://www.nuget.org/packages/Incursa.Generators/",
+      "Source": "https://github.com/incursa/generators",
+      "Category": "EnhancementClass",
+      "AddedOn": "2026-11-30T00:00:00"
     }
   ]
 }
