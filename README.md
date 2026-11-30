@@ -1,10 +1,10 @@
-# RSCG - 312 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
+# RSCG - 313 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
 
-The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 312 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
+The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 313 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
 
 This system serves as both a learning resource for .NET developers interested in source generators and an automated pipeline for maintaining up-to-date documentation about the RSCG ecosystem
 
-## Latest Update : 2026-11-30 => 30 November 2026
+## Latest Update : 2026-12-23 => 23 December 2026
 
 If you want to see examples with code, please click  ***[List V2](https://ignatandrei.github.io/RSCG_Examples/v2/docs/List-of-RSCG)***
 
@@ -24,11 +24,33 @@ If you want to be notified each time I add a new RSCG example , please click htt
 
 ## Content 
 
-Those are the 312 Roslyn Source Code Generators that I have tested you can see and download source code example.
+Those are the 313 Roslyn Source Code Generators that I have tested you can see and download source code example.
 ( including 16 from Microsoft )
+### 313. [Hardcoded.NET](https://ignatandrei.github.io/RSCG_Examples/v2/docs/Hardcoded.NET) , in the [FilesToCode](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#filestocode) category 
+
+Generated on : 2026-12-23 => 23 December 2026
+
+<details>
+  <summary>Expand</summary>
+
+
+
+Author: Emanuele Onnivello
+
+Turn 'hardcoding' into a performance feature. Ironic, but accurate. It is a source generator that leverages Roslyn to convert resources into mapped constants. 
+
+Nuget: [https://www.nuget.org/packages/Hardcoded.NET/](https://www.nuget.org/packages/Hardcoded.NET/) 
+
+
+Link: [https://ignatandrei.github.io/RSCG_Examples/v2/docs/Hardcoded.NET](https://ignatandrei.github.io/RSCG_Examples/v2/docs/Hardcoded.NET)
+
+Source: [https://codeberg.org/wave/Hardcoded.NET](https://codeberg.org/wave/Hardcoded.NET)
+
+</details>
+
 ### 312. [Incursa.Generators](https://ignatandrei.github.io/RSCG_Examples/v2/docs/Incursa.Generators) , in the [EnhancementClass](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#enhancementclass) category 
 
-Generated on : 2026-11-30 => 30 November 2026
+Generated on : 2026-11-22 => 22 November 2026
 
 <details>
   <summary>Expand</summary>

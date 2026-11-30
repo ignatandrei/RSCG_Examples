@@ -1,0 +1,22 @@
+{
+  "generator": {
+    "name": "Hardcoded.NET",
+    "nuget": [
+      "https://www.nuget.org/packages/Hardcoded.NET/"
+    ],
+    "link": "https://codeberg.org/wave/Hardcoded.NET",
+    "author": "Emanuele Onnivello",
+    "source": "https://codeberg.org/wave/Hardcoded.NET"
+  },
+  "data": {
+    "goodFor": ["Generating compile-time SQL string constants from .sql files"],
+    "csprojDemo": "HardcodedDemo.csproj",
+    "csFiles": ["Program.cs", "PersonQueries.sql"],
+    "excludeDirectoryGenerated": [""],
+    "includeAdditionalFiles": [""]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}
