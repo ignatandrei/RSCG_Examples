@@ -1864,5 +1864,17 @@
     "category": "Validator",
     "href": "/RSCG_Examples/v2/docs/ZeroAlloc.Validation/",
     "body": "Package Description"
+  },
+  {
+    "title": "Incursa.Generators",
+    "category": "EnhancementClass",
+    "href": "/RSCG_Examples/v2/docs/Incursa.Generators/",
+    "body": "Roslyn source generators for strongly typed identifiers, enums, DTOs, and value objects from JSON or XML definitions."
+  },
+  {
+    "title": "Hardcoded.NET",
+    "category": "FilesToCode",
+    "href": "/RSCG_Examples/v2/docs/Hardcoded.NET/",
+    "body": "Turn \u0027hardcoding\u0027 into a performance feature. Ironic, but accurate. It is a source generator that leverages Roslyn to convert resources into mapped constants."
   }
 ]
