@@ -1,0 +1,25 @@
+{
+  "generator": {
+    "name": "ZeroAlloc.Validation",
+    "nuget": [
+      "https://www.nuget.org/packages/ZeroAlloc.Validation/"
+    ],
+    "link": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation",
+    "author": "Marcel Roozekrans",
+    "source": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation"
+  },
+  "data": {
+    "goodFor": [
+      "Generating attribute-based validators without reflection"
+    ],
+    "csprojDemo": "ZeroAllocValidationDemo.csproj",
+    "csFiles": [
+      "Person.cs",
+      "Program.cs"
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

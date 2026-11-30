@@ -309,3 +309,4 @@ Nr,Key,Source,Category
 308,Synthetix, https://github.com/Nertti-Technologies/Synthetix,Mapper
 309,VoloGen, https://github.com/OleksandrTsvirkun/VoloGen,EnhancementClass
 310,Splice, https://github.com/Tyrrx/Splice,AOP
+311,ZeroAlloc.Validation, https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation,Validator

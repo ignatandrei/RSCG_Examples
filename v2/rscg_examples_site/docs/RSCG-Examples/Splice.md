@@ -132,17 +132,17 @@ The framework provides two ways to specify the target method:
 
 ```csharp
 [Interceptor(typeof(TargetType), "MethodName")]
-```
-</details>
 
+
+```
 <details>
 <summary><b>2. Generic-based (Clean syntax)</b></summary>
 
 ```csharp
 [Interceptor<TargetType>("MethodName")]
-```
-</details>
 
+
+```
 ---
 
 ###### Configuration Details ⚙️
