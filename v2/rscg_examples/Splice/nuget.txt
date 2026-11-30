@@ -1,0 +1,1 @@
+A C# .NET library for Roslyn Source Generators implementing C# 14 Interceptors.
