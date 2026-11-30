@@ -135,7 +135,7 @@ The framework provides two ways to specify the target method:
 
 
 ```
-<details>
+</details>
 <summary><b>2. Generic-based (Clean syntax)</b></summary>
 
 ```csharp
@@ -143,6 +143,7 @@ The framework provides two ways to specify the target method:
 
 
 ```
+
 ---
 
 ###### Configuration Details ⚙️
