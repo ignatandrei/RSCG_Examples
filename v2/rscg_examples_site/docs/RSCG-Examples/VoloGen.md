@@ -325,7 +325,7 @@ Contributions are welcome! Please read the [Contributing Guide](https://github.c
 
 ###### Code of Conduct
 
-This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md).
+This project follows the [Contributor Covenant Code of Conduct](https://github.com/OleksandrTsvirkun/VoloGen/CODE_OF_CONDUCT.md).
 
 ###### Security
 

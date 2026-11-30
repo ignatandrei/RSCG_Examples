@@ -118,7 +118,10 @@ public class MultiGeneratorV2
         if (File.Exists(nameFile))
         { 
             var text=await File.ReadAllTextAsync(nameFile);
-            
+            text = text.Replace("(CODE_OF_CONDUCT", $"({d.Generator!.Source}/CODE_OF_CONDUCT");
+
+            text = text.Replace("(COMPATIBILITY", $"({d.Generator!.Source}/COMPATIBILITY");
+
             text = text.Replace("(COMPATIBILITY", $"({d.Generator!.Source}/COMPATIBILITY");
             text = text.Replace("(USAGE", $"({d.Generator!.Source}/USAGE");
 

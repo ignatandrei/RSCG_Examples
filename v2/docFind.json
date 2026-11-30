@@ -1851,6 +1851,6 @@
     "title": "VoloGen",
     "category": "EnhancementClass",
     "href": "/RSCG_Examples/v2/docs/VoloGen/",
-    "body": "Marker attribute for the VoloGen parsable source generator. Annotate a partial type with [AutoParsable] to generate IParsable\u003CT\u003E, ISpanParsable\u003CT\u003E, and optional IUtf8SpanParsable\u003CT\u003E implementations."
+    "body": "Annotate a partial type with [AutoParsable] to generate IParsable of T, ISpanParsable of T, and optional IUtf8SpanParsable of T implementations."
   }
 ]
