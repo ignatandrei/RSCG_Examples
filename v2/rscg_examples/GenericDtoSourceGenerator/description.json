@@ -1,0 +1,27 @@
+{
+  "generator": {
+    "name": "GenericDtoSourceGenerator",
+    "nuget": [
+      "https://www.nuget.org/packages/BinaryCoffee.GenericDto/"
+    ],
+    "link": "https://github.com/stescobedo92/GenericDtoSourceGenerator",
+    "author": "Sergio Triana Escobedo",
+    "source": "https://github.com/stescobedo92/GenericDtoSourceGenerator"
+  },
+  "data": {
+    "goodFor": [
+      "Generating DTOs and mapping methods from domain models"
+    ],
+    "csprojDemo": "GenericDtoDemo.csproj",
+    "csFiles": [
+      "Person.cs",
+      "Program.cs"
+    ],
+    "excludeDirectoryGenerated": [],
+    "includeAdditionalFiles": []
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

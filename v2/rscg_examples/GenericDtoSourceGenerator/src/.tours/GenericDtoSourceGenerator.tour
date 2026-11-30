@@ -1,0 +1,48 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "GenericDtoSourceGenerator",
+  "steps": 
+  [
+    {
+      "file": "GenericDtoDemo/GenericDtoDemo.csproj",
+      "description": "First, we add Nuget  [BinaryCoffee.GenericDto](https://www.nuget.org/packages/BinaryCoffee.GenericDto/) in csproj  ",
+      "pattern": "BinaryCoffee.GenericDto"
+    }
+
+        ,{
+        "file": "GenericDtoDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project GenericDtoDemo/GenericDtoDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "GenericDtoDemo/Person.cs",
+        "description": "File Person.cs  ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "GenericDtoDemo/obj/GX/GenericDto.Analyzers/GenericDto.Analyzers.Generators.DtoSourceGenerator/GenericDtoDemo.Dto.PersonDtoMapper.g.cs",
+        "description": "Generated File 3  from 3 : GenericDtoDemo.Dto.PersonDtoMapper.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "GenericDtoDemo/obj/GX/GenericDto.Analyzers/GenericDto.Analyzers.Generators.DtoSourceGenerator/GenericDtoDemo.Dto.PersonDto.g.cs",
+        "description": "Generated File 2  from 3 : GenericDtoDemo.Dto.PersonDto.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "GenericDtoDemo/obj/GX/GenericDto.Analyzers/GenericDto.Analyzers.Generators.DtoSourceGenerator/GenericDtoAttributeMarker.g.cs",
+        "description": "Generated File 1  from 3 : GenericDtoAttributeMarker.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

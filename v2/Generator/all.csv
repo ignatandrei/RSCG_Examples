@@ -312,3 +312,4 @@ Nr,Key,Source,Category
 311,ZeroAlloc.Validation, https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation,Validator
 312,Incursa.Generators, https://github.com/incursa/generators,EnhancementClass
 313,Hardcoded.NET, https://codeberg.org/wave/Hardcoded.NET,FilesToCode
+314,GenericDtoSourceGenerator, https://github.com/stescobedo92/GenericDtoSourceGenerator,Mapper

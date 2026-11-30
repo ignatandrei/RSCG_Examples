@@ -1,0 +1,1 @@
+Core attributes for GenericDto source generator - automatically generate DTOs from your domain models at compile time using Roslyn source generators.
