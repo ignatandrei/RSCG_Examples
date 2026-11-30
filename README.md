@@ -59,7 +59,7 @@ Generated on : 2026-11-19 => 19 November 2026
 
 Author: Oleksandr Tsvirkun
 
-Marker attribute for the VoloGen parsable source generator. Annotate a partial type with [AutoParsable] to generate IParsable<T>, ISpanParsable<T>, and optional IUtf8SpanParsable<T> implementations. 
+Marker attribute for the VoloGen parsable source generator. Annotate a partial type with [AutoParsable] to generate IParsable\<T\>, ISpanParsable\<T\>, and optional IUtf8SpanParsable\<T\> implementations. 
 
 Nuget: [https://www.nuget.org/packages/VoloGen.Parsable/](https://www.nuget.org/packages/VoloGen.Parsable/) 
 

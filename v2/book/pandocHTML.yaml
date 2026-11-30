@@ -323,6 +323,7 @@ input-files:
 - examples/ZeroAlloc.Resilience.html
 - examples/Synthetix.html
 - examples/VoloGen.html
+- examples/Splice.html
 
 # or you may use input-file: with a single value
 # defaults:
