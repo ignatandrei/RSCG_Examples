@@ -1858,5 +1858,11 @@
     "category": "AOP",
     "href": "/RSCG_Examples/v2/docs/Splice/",
     "body": "A C# .NET library for Roslyn Source Generators implementing C# 14 Interceptors."
+  },
+  {
+    "title": "ZeroAlloc.Validation",
+    "category": "Validator",
+    "href": "/RSCG_Examples/v2/docs/ZeroAlloc.Validation/",
+    "body": "Package Description"
   }
 ]

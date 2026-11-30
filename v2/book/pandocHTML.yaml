@@ -324,6 +324,7 @@ input-files:
 - examples/Synthetix.html
 - examples/VoloGen.html
 - examples/Splice.html
+- examples/ZeroAlloc.Validation.html
 
 # or you may use input-file: with a single value
 # defaults:

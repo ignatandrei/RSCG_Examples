@@ -2481,6 +2481,14 @@
       "Source": "https://github.com/Tyrrx/Splice",
       "Category": "AOP",
       "AddedOn": "2026-11-20T00:00:00"
+    },
+    {
+      "Name": "ZeroAlloc.Validation",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Validation",
+      "NuGet": "https://www.nuget.org/packages/ZeroAlloc.Validation/",
+      "Source": "https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation",
+      "Category": "Validator",
+      "AddedOn": "2026-11-21T00:00:00"
     }
   ]
 }
