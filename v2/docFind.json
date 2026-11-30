@@ -1876,5 +1876,11 @@
     "category": "FilesToCode",
     "href": "/RSCG_Examples/v2/docs/Hardcoded.NET/",
     "body": "Turn \u0027hardcoding\u0027 into a performance feature. Ironic, but accurate. It is a source generator that leverages Roslyn to convert resources into mapped constants."
+  },
+  {
+    "title": "GenericDtoSourceGenerator",
+    "category": "Mapper",
+    "href": "/RSCG_Examples/v2/docs/GenericDtoSourceGenerator/",
+    "body": "Core attributes for GenericDto source generator - automatically generate DTOs from your domain models at compile time using Roslyn source generators."
   }
 ]
