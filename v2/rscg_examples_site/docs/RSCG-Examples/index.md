@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 311 RSCG list by category
-description: 311 RSCG list by category
+title: 312 RSCG list by category
+description: 312 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -598,7 +598,7 @@ import DocCardList from '@theme/DocCardList';
 ## EnhancementClass 
 <details>
     
-  <summary>Expand EnhancementClass =>examples:34</summary>
+  <summary>Expand EnhancementClass =>examples:35</summary>
         
 
 
@@ -768,6 +768,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [VoloGen](/docs/VoloGen)
+
+        
+
+
+[Incursa.Generators](/docs/Incursa.Generators)
 
 </details>
     
@@ -2151,6 +2156,8 @@ flowchart LR;
     EnhancementClass--> Tenekon.MethodOverloads.SourceGenerator((Tenekon.MethodOverloads.SourceGenerator))
 
     EnhancementClass--> VoloGen((VoloGen))
+
+    EnhancementClass--> Incursa.Generators((Incursa.Generators))
 
     EnhancementProject--> ThisAssembly((ThisAssembly))
 

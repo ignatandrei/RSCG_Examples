@@ -1,0 +1,17 @@
+{
+  "name": "Person",
+  "namespace": "Incursa.Generators.Demo",
+  "strict": true,
+  "properties": [
+    {
+      "name": "FirstName",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "LastName",
+      "type": "string",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "generator": {
+    "name": "Incursa.Generators",
+    "nuget": [
+      "https://www.nuget.org/packages/Incursa.Generators/"
+    ],
+    "link": "https://github.com/incursa/generators",
+    "author": "Incursa",
+    "source": "https://github.com/incursa/generators"
+  },
+  "data": {
+    "goodFor": [
+      "Generating strongly typed DTO and entity models from JSON or XML definitions"
+    ],
+    "csprojDemo": "IncursaGeneratorsDemo.csproj",
+    "csFiles": [
+      "Program.cs"
+    ],
+    "excludeDirectoryGenerated": [],
+    "includeAdditionalFiles": [
+      "Person.dto.json"
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

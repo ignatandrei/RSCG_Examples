@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+    <CompilerGeneratedFilesOutputPath>$(BaseIntermediateOutputPath)\GX</CompilerGeneratedFilesOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Incursa.Generators" Version="3.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>analyzers;build;buildTransitive;contentFiles</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="FluentValidation" Version="12.2.0" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,36 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "Incursa.Generators",
+  "steps": 
+  [
+    {
+      "file": "IncursaGeneratorsDemo/IncursaGeneratorsDemo.csproj",
+      "description": "First, we add Nuget  [Incursa.Generators](https://www.nuget.org/packages/Incursa.Generators/) in csproj  ",
+      "pattern": "Incursa.Generators"
+    }
+
+        ,{
+        "file": "IncursaGeneratorsDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project IncursaGeneratorsDemo/IncursaGeneratorsDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "IncursaGeneratorsDemo/Person.dto.json",
+        "description": "Generated File 2  from 2 : Person.dto.json ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "IncursaGeneratorsDemo/obj/GX/Incursa.Generators/Incursa.Generators.DtoEntitySourceGenerator/Incursa.Generators.Demo.Person.g.cs",
+        "description": "Generated File 1  from 2 : Incursa.Generators.Demo.Person.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

@@ -1,10 +1,10 @@
-# RSCG - 311 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
+# RSCG - 312 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
 
-The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 311 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
+The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 312 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
 
 This system serves as both a learning resource for .NET developers interested in source generators and an automated pipeline for maintaining up-to-date documentation about the RSCG ecosystem
 
-## Latest Update : 2026-11-21 => 21 November 2026
+## Latest Update : 2026-11-30 => 30 November 2026
 
 If you want to see examples with code, please click  ***[List V2](https://ignatandrei.github.io/RSCG_Examples/v2/docs/List-of-RSCG)***
 
@@ -24,8 +24,30 @@ If you want to be notified each time I add a new RSCG example , please click htt
 
 ## Content 
 
-Those are the 311 Roslyn Source Code Generators that I have tested you can see and download source code example.
+Those are the 312 Roslyn Source Code Generators that I have tested you can see and download source code example.
 ( including 16 from Microsoft )
+### 312. [Incursa.Generators](https://ignatandrei.github.io/RSCG_Examples/v2/docs/Incursa.Generators) , in the [EnhancementClass](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#enhancementclass) category 
+
+Generated on : 2026-11-30 => 30 November 2026
+
+<details>
+  <summary>Expand</summary>
+
+
+
+Author: Incursa
+
+Roslyn source generators for strongly typed identifiers, enums, DTOs, and value objects from JSON or XML definitions. 
+
+Nuget: [https://www.nuget.org/packages/Incursa.Generators/](https://www.nuget.org/packages/Incursa.Generators/) 
+
+
+Link: [https://ignatandrei.github.io/RSCG_Examples/v2/docs/Incursa.Generators](https://ignatandrei.github.io/RSCG_Examples/v2/docs/Incursa.Generators)
+
+Source: [https://github.com/incursa/generators](https://github.com/incursa/generators)
+
+</details>
+
 ### 311. [ZeroAlloc.Validation](https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Validation) , in the [Validator](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#validator) category 
 
 Generated on : 2026-11-21 => 21 November 2026
