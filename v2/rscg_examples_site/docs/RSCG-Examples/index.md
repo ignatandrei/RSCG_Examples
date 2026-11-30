@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 313 RSCG list by category
-description: 313 RSCG list by category
+title: 314 RSCG list by category
+description: 314 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -1375,7 +1375,7 @@ import DocCardList from '@theme/DocCardList';
 ## Mapper 
 <details>
     
-  <summary>Expand Mapper =>examples:17</summary>
+  <summary>Expand Mapper =>examples:18</summary>
         
 
 
@@ -1460,6 +1460,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [Synthetix](/docs/Synthetix)
+
+        
+
+
+[GenericDtoSourceGenerator](/docs/GenericDtoSourceGenerator)
 
 </details>
     
@@ -2407,6 +2412,8 @@ flowchart LR;
     Mapper--> DevSource.ObjectMapping((DevSource.ObjectMapping))
 
     Mapper--> Synthetix((Synthetix))
+
+    Mapper--> GenericDtoSourceGenerator((GenericDtoSourceGenerator))
 
     MCP--> RSCG_MCP2OpenAPI((RSCG_MCP2OpenAPI))
 

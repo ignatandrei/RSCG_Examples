@@ -1895,5 +1895,11 @@
     "Category": 8,
     "dtStart": "2026-12-23T00:00:00",
     "show": true
+  },
+  {
+    "ID": "GenericDtoSourceGenerator",
+    "Category": 6,
+    "dtStart": "2026-11-24T00:00:00",
+    "show": true
   }
 ]

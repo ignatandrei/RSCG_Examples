@@ -2505,6 +2505,14 @@
       "Source": "https://codeberg.org/wave/Hardcoded.NET",
       "Category": "FilesToCode",
       "AddedOn": "2026-12-23T00:00:00"
+    },
+    {
+      "Name": "GenericDtoSourceGenerator",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/GenericDtoSourceGenerator",
+      "NuGet": "https://www.nuget.org/packages/BinaryCoffee.GenericDto/",
+      "Source": "https://github.com/stescobedo92/GenericDtoSourceGenerator",
+      "Category": "Mapper",
+      "AddedOn": "2026-11-24T00:00:00"
     }
   ]
 }
