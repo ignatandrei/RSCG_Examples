@@ -2513,6 +2513,14 @@
       "Source": "https://github.com/stescobedo92/GenericDtoSourceGenerator",
       "Category": "Mapper",
       "AddedOn": "2026-11-24T00:00:00"
+    },
+    {
+      "Name": "ScribanGen",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/ScribanGen",
+      "NuGet": "https://www.nuget.org/packages/Dartk.ScribanGen/",
+      "Source": "https://github.com/dartk/ScribanGen",
+      "Category": "Templating",
+      "AddedOn": "2026-11-25T00:00:00"
     }
   ]
 }

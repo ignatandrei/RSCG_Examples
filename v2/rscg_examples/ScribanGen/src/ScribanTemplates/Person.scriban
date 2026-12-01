@@ -1,0 +1,21 @@
+{{- include '_person.scriban' -}}
+namespace ScribanGenDemo;
+
+public sealed record Person(string FirstName, string LastName)
+{
+    public static Person AndreiIgnat { get; } = new("{{ first_name }}", "{{ last_name }}");
+
+    public string FullName => $"{FirstName} {LastName}";
+
+    public string ToHtml() => $"""
+    <article class="person">
+        <h1>{FullName}</h1>
+        <dl>
+            <dt>First name</dt>
+            <dd>{FirstName}</dd>
+            <dt>Last name</dt>
+            <dd>{LastName}</dd>
+        </dl>
+    </article>
+    """;
+}

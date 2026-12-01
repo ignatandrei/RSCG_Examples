@@ -1,0 +1,32 @@
+{
+  "generator": {
+    "name": "ScribanGen",
+    "nuget": [
+      "https://www.nuget.org/packages/Dartk.ScribanGen/"
+    ],
+    "link": "https://github.com/dartk/ScribanGen",
+    "author": "Dmitry Artemkin",
+    "source": "https://github.com/dartk/ScribanGen"
+  },
+  "data": {
+    "goodFor": [
+      "Rendering Scriban templates into C# source files",
+      "Reusing template fragments with include"
+    ],
+    "csprojDemo": "ScribanGenDemo.csproj",
+    "csFiles": [
+      "Program.cs","_person.scriban","Person.scriban"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      "ScribanTemplates/Person.scriban",
+      "ScribanTemplates/_person.scriban"
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

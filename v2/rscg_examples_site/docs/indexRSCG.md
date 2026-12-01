@@ -7,9 +7,9 @@ slug: /List-of-RSCG
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 
-## 314 RSCG with examples in descending chronological order
+## 315 RSCG with examples in descending chronological order
 
-This is the list of 314 ( 16 from Microsoft) RSCG with examples 
+This is the list of 315 ( 16 from Microsoft) RSCG with examples 
 
 [See by category](/docs/rscg-examples) [See as json](/exports/RSCG.json) [See as Excel](/exports/RSCG.xlsx)
 
@@ -20,6 +20,7 @@ This is the list of 314 ( 16 from Microsoft) RSCG with examples
 
 | No        | Name  | Date | Category |
 | --------- | ----- | ---- | -------- |  
+|315| [ScribanGen by Dmitry Artemkin ](/docs/ScribanGen)|2026-11-25 => 25 November 2026 | [Templating](/docs/Categories/Templating) |
 |314| [GenericDtoSourceGenerator by Sergio Triana Escobedo ](/docs/GenericDtoSourceGenerator)|2026-11-24 => 24 November 2026 | [Mapper](/docs/Categories/Mapper) |
 |313| [Hardcoded.NET by Emanuele Onnivello ](/docs/Hardcoded.NET)|2026-12-23 => 23 December 2026 | [FilesToCode](/docs/Categories/FilesToCode) |
 |312| [Incursa.Generators by Incursa ](/docs/Incursa.Generators)|2026-11-22 => 22 November 2026 | [EnhancementClass](/docs/Categories/EnhancementClass) |

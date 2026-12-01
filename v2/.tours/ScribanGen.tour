@@ -1,0 +1,54 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "ScribanGen",
+  "steps": 
+  [
+    {
+      "file": "rscg_examples/ScribanGen/src/ScribanGenDemo.csproj",
+      "description": "First, we add Nuget  [Dartk.ScribanGen](https://www.nuget.org/packages/Dartk.ScribanGen/) in csproj  ",
+      "pattern": "Dartk.ScribanGen"
+    }
+
+        ,{
+        "file": "rscg_examples/ScribanGen/src/ScribanTemplates/Person.scriban",
+        "description": "File Person.scriban  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "rscg_examples/ScribanGen/src/ScribanTemplates/_person.scriban",
+        "description": "File _person.scriban  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "rscg_examples/ScribanGen/src/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project rscg_examples/ScribanGen/src/ScribanGenDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "rscg_examples/ScribanGen/src/ScribanTemplates/_person.scriban",
+        "description": "Generated File 3  from 3 : _person.scriban ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "rscg_examples/ScribanGen/src/ScribanTemplates/Person.scriban",
+        "description": "Generated File 2  from 3 : Person.scriban ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "rscg_examples/ScribanGen/src/obj/GX/ScribanGen/ScribanGen.ScribanIncrementalGenerator/Person.g.cs",
+        "description": "Generated File 1  from 3 : Person.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}
