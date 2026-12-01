@@ -1,6 +1,6 @@
-# RSCG - 314 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
+# RSCG - 315 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
 
-The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 314 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
+The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 315 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
 
 This system serves as both a learning resource for .NET developers interested in source generators and an automated pipeline for maintaining up-to-date documentation about the RSCG ecosystem
 
@@ -24,8 +24,30 @@ If you want to be notified each time I add a new RSCG example , please click htt
 
 ## Content 
 
-Those are the 314 Roslyn Source Code Generators that I have tested you can see and download source code example.
+Those are the 315 Roslyn Source Code Generators that I have tested you can see and download source code example.
 ( including 16 from Microsoft )
+### 315. [ScribanGen](https://ignatandrei.github.io/RSCG_Examples/v2/docs/ScribanGen) , in the [Templating](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#templating) category 
+
+Generated on : 2026-11-25 => 25 November 2026
+
+<details>
+  <summary>Expand</summary>
+
+
+
+Author: Dmitry Artemkin
+
+Generate C# code from Scriban templates 
+
+Nuget: [https://www.nuget.org/packages/Dartk.ScribanGen/](https://www.nuget.org/packages/Dartk.ScribanGen/) 
+
+
+Link: [https://ignatandrei.github.io/RSCG_Examples/v2/docs/ScribanGen](https://ignatandrei.github.io/RSCG_Examples/v2/docs/ScribanGen)
+
+Source: [https://github.com/dartk/ScribanGen](https://github.com/dartk/ScribanGen)
+
+</details>
+
 ### 314. [GenericDtoSourceGenerator](https://ignatandrei.github.io/RSCG_Examples/v2/docs/GenericDtoSourceGenerator) , in the [Mapper](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#mapper) category 
 
 Generated on : 2026-11-24 => 24 November 2026
