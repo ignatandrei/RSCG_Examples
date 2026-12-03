@@ -13,7 +13,7 @@ jobs:
       pull-requests: write
     uses: ./.github/workflows/compile.yml
     with:
-      nodeVersion: 20.9.0
+      nodeVersion: 24.3.0
 
   build:
     needs:
