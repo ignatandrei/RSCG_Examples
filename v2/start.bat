@@ -2,4 +2,4 @@ rem wt new-tab   --title RootSource --suppressApplicationTitle -p "Windows Power
 cd Generator 
 dotnet restore
 cd ..
-wt new-tab   --title RootSource --suppressApplicationTitle -p "Windows PowerShell" -d . cmd /k "code . && powershell" ;split-pane  --title Doc --suppressApplicationTitle -V -p "Windows PowerShell" -d . cmd /k "cd rscg_examples_site &&  npm run start --watch && powershell" ;split-pane  --title LocalAPI_NetCore --suppressApplicationTitle -V -p "Windows PowerShell" -d . cmd /k "cd Generator && dotnet watch run --no-restore --no-hot-reload" 
+wt new-tab   --title RootSource --suppressApplicationTitle -p "Windows PowerShell" -d . cmd /k "code . && powershell" ;split-pane  --title Doc --suppressApplicationTitle -V -p "Windows PowerShell" -d . cmd /k "cd rscg_examples_site && pwsh -NoProfile -File start-with-emfile-retry.ps1 && powershell" ;split-pane  --title LocalAPI_NetCore --suppressApplicationTitle -V -p "Windows PowerShell" -d . cmd /k "cd Generator && dotnet watch run --no-restore --no-hot-reload"
