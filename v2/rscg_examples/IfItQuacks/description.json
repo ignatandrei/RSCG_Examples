@@ -1,0 +1,32 @@
+{
+  "generator": {
+    "name": "IfItQuacks",
+    "nuget": [
+      "https://www.nuget.org/packages/IfItQuacks/"
+    ],
+    "link": "https://github.com/linkdotnet/IfItQuacks",
+    "author": "Steven Giesel",
+    "source": "https://github.com/linkdotnet/IfItQuacks"
+  },
+  "data": {
+    "goodFor": [
+      "Compile-time checked structural duck typing",
+      "Adapting classes and anonymous types to interfaces without implementing them",
+      "Generating interface adapters without reflection or dynamic"
+    ],
+    "csprojDemo": "IfItQuacksDemo.csproj",
+    "csFiles": [
+      "Program.cs"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      ""
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 316 RSCG list by category
-description: 316 RSCG list by category
+title: 317 RSCG list by category
+description: 317 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -1286,7 +1286,7 @@ import DocCardList from '@theme/DocCardList';
 ## Interface 
 <details>
     
-  <summary>Expand Interface =>examples:14</summary>
+  <summary>Expand Interface =>examples:15</summary>
         
 
 
@@ -1356,6 +1356,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [ShadowWriterNullobjects](/docs/ShadowWriterNullobjects)
+
+        
+
+
+[IfItQuacks](/docs/IfItQuacks)
 
 </details>
     
@@ -2386,6 +2391,8 @@ flowchart LR;
     Interface--> AutoInterface((AutoInterface))
 
     Interface--> ShadowWriterNullobjects((ShadowWriterNullobjects))
+
+    Interface--> IfItQuacks((IfItQuacks))
 
     Linq--> zlinq((zlinq))
 

@@ -51,7 +51,7 @@ Dom Duva
 
 ![Vitreous logo](https://raw.githubusercontent.com/DomDuva/Vitreous/main/src/icon.png)
 
-# Vitreous
+### Vitreous
 
 [![Vitreous](https://img.shields.io/nuget/v/Vitreous.svg?label=Vitreous)](https://www.nuget.org/packages/Vitreous)
 [![Downloads](https://img.shields.io/nuget/dt/Vitreous.svg?label=downloads)](https://www.nuget.org/packages/Vitreous)
@@ -68,7 +68,7 @@ A high-performance, source-generated mediator for .NET — a modern alternative 
 
 **Documentation: [domduva.github.io/Vitreous](https://domduva.github.io/Vitreous/)** — guides, concepts, the API reference and a step-by-step tutorial.
 
-## Packages
+###### Packages
 
 | Package | Purpose | Docs |
 |---|---|---|
@@ -84,7 +84,7 @@ A high-performance, source-generated mediator for .NET — a modern alternative 
 
 ---
 
-## Quick start
+###### Quick start
 
 Three steps from an empty project to a working dispatch.
 
@@ -142,7 +142,7 @@ That's it. No attributes, no assembly scanning, and the compiler warns you (`VIT
 
 ---
 
-## Templates
+###### Templates
 
 ```
 dotnet new install Vitreous.Templates
@@ -165,7 +165,7 @@ Every project template takes `-f net8.0` to `net11.0`, `--validation` and `--tes
 
 ---
 
-## Performance
+###### Performance
 
 Dispatch against MediatR on .NET 11.0.0 (Intel Xeon Silver 4114, 2.2 GHz). Source: [`benchmark/Vitreous.Benchmarks`](https://github.com/DomDuva/Vitreous/tree/main/benchmark/Vitreous.Benchmarks).
 
@@ -185,7 +185,7 @@ Startup with 200+ handlers registered is **~150× faster** and allocates **~50×
 
 ---
 
-## Documentation
+###### Documentation
 
 Everything lives on the [documentation site](https://domduva.github.io/Vitreous/).
 
@@ -225,7 +225,7 @@ Everything lives on the [documentation site](https://domduva.github.io/Vitreous/
 
 ---
 
-## Versioning
+###### Versioning
 
 Vitreous follows [Semantic Versioning](https://semver.org) from 1.0: a 1.x release doesn't break code that builds against an earlier 1.x. Upgrade `Vitreous` and `Vitreous.SourceGeneration` together; the generated code works with an older or newer core within 1.x, but the same version is what's tested. Two things aren't covered:
 
@@ -236,7 +236,7 @@ Vitreous targets .NET 8, 9, 10 and 11 in one package, and keeps targeting older 
 
 ---
 
-## License
+###### License
 
 MIT
 
