@@ -1888,5 +1888,11 @@
     "category": "Templating",
     "href": "/RSCG_Examples/v2/docs/ScribanGen/",
     "body": "Generate C# code from Scriban templates"
+  },
+  {
+    "title": "Vitreous",
+    "category": "Mediator",
+    "href": "/RSCG_Examples/v2/docs/Vitreous/",
+    "body": "Roslyn source generator for Vitreous \u2014 zero-reflection handler dispatch and DI registration."
   }
 ]
