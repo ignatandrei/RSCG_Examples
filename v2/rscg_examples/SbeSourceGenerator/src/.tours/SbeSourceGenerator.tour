@@ -1,0 +1,90 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "SbeSourceGenerator",
+  "steps": 
+  [
+    {
+      "file": "SbeSourceGeneratorDemo/SbeSourceGeneratorDemo.csproj",
+      "description": "First, we add Nuget  [SbeSourceGenerator](https://www.nuget.org/packages/SbeSourceGenerator/) in csproj  ",
+      "pattern": "SbeSourceGenerator"
+    }
+
+        ,{
+        "file": "SbeSourceGeneratorDemo/Schemas/trade.xml",
+        "description": "File trade.xml  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project SbeSourceGeneratorDemo/SbeSourceGeneratorDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/trade_1E11964E/SbeDemo.V0/Types/TradeId.cs",
+        "description": "Generated File 10  from 10 : TradeId.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/trade_1E11964E/SbeDemo.V0/Types/Quantity.cs",
+        "description": "Generated File 9  from 10 : Quantity.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/trade_1E11964E/SbeDemo.V0/Types/Price.cs",
+        "description": "Generated File 8  from 10 : Price.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/trade_1E11964E/SbeDemo.V0/Messages/Trade.cs",
+        "description": "Generated File 7  from 10 : Trade.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/trade_1E11964E/SbeDemo.V0/Dispatcher/SbeDispatcher.cs",
+        "description": "Generated File 6  from 10 : SbeDispatcher.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/trade_1E11964E/SbeDemo.V0/Dispatcher/ISbeMessageHandler.cs",
+        "description": "Generated File 5  from 10 : ISbeMessageHandler.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/trade_1E11964E/SbeDemo.V0/Composites/MessageHeader.cs",
+        "description": "Generated File 4  from 10 : MessageHeader.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/SbeDemo.V0/Runtime/SpanWriter.cs",
+        "description": "Generated File 3  from 10 : SpanWriter.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/SbeDemo.V0/Runtime/SpanReader.cs",
+        "description": "Generated File 2  from 10 : SpanReader.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "SbeSourceGeneratorDemo/obj/GX/SbeSourceGenerator/SbeSourceGenerator.SBESourceGenerator/SbeSourceGenerator.Runtime.SemanticTypes.g.cs",
+        "description": "Generated File 1  from 10 : SbeSourceGenerator.Runtime.SemanticTypes.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}
