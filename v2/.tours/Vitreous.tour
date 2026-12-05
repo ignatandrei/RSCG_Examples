@@ -1,0 +1,42 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "Vitreous",
+  "steps": 
+  [
+    {
+      "file": "rscg_examples/Vitreous/src/VitreousDemo.csproj",
+      "description": "First, we add Nuget  [Vitreous.SourceGeneration](https://www.nuget.org/packages/Vitreous.SourceGeneration/) in csproj  ",
+      "pattern": "Vitreous.SourceGeneration"
+    }
+
+        ,{
+        "file": "rscg_examples/Vitreous/src/CreateOrder.cs",
+        "description": "File CreateOrder.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "rscg_examples/Vitreous/src/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project rscg_examples/Vitreous/src/VitreousDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "rscg_examples/Vitreous/src/obj/GX/Vitreous.SourceGeneration/Vitreous.SourceGeneration.VitreousGenerator/VitreousServiceCollectionExtensions.g.cs",
+        "description": "Generated File 2  from 2 : VitreousServiceCollectionExtensions.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "rscg_examples/Vitreous/src/obj/GX/Vitreous.SourceGeneration/Vitreous.SourceGeneration.VitreousGenerator/VitreousDispatcher.g.cs",
+        "description": "Generated File 1  from 2 : VitreousDispatcher.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}
