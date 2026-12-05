@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 317 RSCG list by category
-description: 317 RSCG list by category
+title: 318 RSCG list by category
+description: 318 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -1655,7 +1655,7 @@ import DocCardList from '@theme/DocCardList';
 ## Serializer 
 <details>
     
-  <summary>Expand Serializer =>examples:14</summary>
+  <summary>Expand Serializer =>examples:15</summary>
         
 
 
@@ -1725,6 +1725,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [BinaryBundle](/docs/BinaryBundle)
+
+        
+
+
+[SbeSourceGenerator](/docs/SbeSourceGenerator)
 
 </details>
     
@@ -2505,6 +2510,8 @@ flowchart LR;
     Serializer--> OutParser((OutParser))
 
     Serializer--> BinaryBundle((BinaryBundle))
+
+    Serializer--> SbeSourceGenerator((SbeSourceGenerator))
 
     SignalR--> TypedSignalR.Client((TypedSignalR.Client))
 

@@ -1900,5 +1900,11 @@
     "category": "Interface",
     "href": "/RSCG_Examples/v2/docs/IfItQuacks/",
     "body": "Compile-time checked structural (duck) typing for C# via a Roslyn source generator and interceptors."
+  },
+  {
+    "title": "SbeSourceGenerator",
+    "category": "Serializer",
+    "href": "/RSCG_Examples/v2/docs/SbeSourceGenerator/",
+    "body": "Roslyn source generator that produces strongly typed code for Simple Binary Encoding (SBE) schemas."
   }
 ]

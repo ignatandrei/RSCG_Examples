@@ -1,0 +1,1 @@
+Roslyn source generator that produces strongly typed code for Simple Binary Encoding (SBE) schemas.
