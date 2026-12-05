@@ -2521,6 +2521,14 @@
       "Source": "https://github.com/dartk/ScribanGen",
       "Category": "Templating",
       "AddedOn": "2026-11-25T00:00:00"
+    },
+    {
+      "Name": "Vitreous",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/Vitreous",
+      "NuGet": "https://www.nuget.org/packages/Vitreous.SourceGeneration/",
+      "Source": "https://github.com/DomDuva/Vitreous",
+      "Category": "Mediator",
+      "AddedOn": "2026-11-26T00:00:00"
     }
   ]
 }

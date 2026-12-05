@@ -314,3 +314,4 @@ Nr,Key,Source,Category
 313,Hardcoded.NET, https://codeberg.org/wave/Hardcoded.NET,FilesToCode
 314,GenericDtoSourceGenerator, https://github.com/stescobedo92/GenericDtoSourceGenerator,Mapper
 315,ScribanGen, https://github.com/dartk/ScribanGen,Templating
+316,Vitreous, https://github.com/DomDuva/Vitreous,Mediator

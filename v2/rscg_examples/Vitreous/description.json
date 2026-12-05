@@ -1,0 +1,27 @@
+{
+  "generator": {
+    "name": "Vitreous",
+    "nuget": [
+      "https://www.nuget.org/packages/Vitreous.SourceGeneration/"
+    ],
+    "link": "https://domduva.github.io/Vitreous/",
+    "author": "Dom Duva",
+    "source": "https://github.com/DomDuva/Vitreous"
+  },
+  "data": {
+    "goodFor": [
+      "Generating mediator handler registration and dispatch code without runtime reflection."
+    ],
+    "csprojDemo": "VitreousDemo.csproj",
+    "csFiles": [
+      "Program.cs",
+      "CreateOrder.cs"
+    ],
+    "excludeDirectoryGenerated": [],
+    "includeAdditionalFiles": []
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}
