@@ -1894,5 +1894,11 @@
     "category": "Mediator",
     "href": "/RSCG_Examples/v2/docs/Vitreous/",
     "body": "Roslyn source generator for Vitreous \u2014 zero-reflection handler dispatch and DI registration."
+  },
+  {
+    "title": "IfItQuacks",
+    "category": "Interface",
+    "href": "/RSCG_Examples/v2/docs/IfItQuacks/",
+    "body": "Compile-time checked structural (duck) typing for C# via a Roslyn source generator and interceptors."
   }
 ]
