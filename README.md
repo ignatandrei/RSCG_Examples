@@ -28,7 +28,7 @@ Those are the 317 Roslyn Source Code Generators that I have tested you can see a
 ( including 16 from Microsoft )
 ### 317. [IfItQuacks](https://ignatandrei.github.io/RSCG_Examples/v2/docs/IfItQuacks) , in the [Interface](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#interface) category 
 
-Generated on : 2026-12-05 => 05 December 2026
+Generated on : 2026-11-27 => 27 November 2026
 
 <details>
   <summary>Expand</summary>

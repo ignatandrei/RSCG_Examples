@@ -2529,6 +2529,14 @@
       "Source": "https://github.com/DomDuva/Vitreous",
       "Category": "Mediator",
       "AddedOn": "2026-11-26T00:00:00"
+    },
+    {
+      "Name": "IfItQuacks",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/IfItQuacks",
+      "NuGet": "https://www.nuget.org/packages/IfItQuacks/",
+      "Source": "https://github.com/linkdotnet/IfItQuacks",
+      "Category": "Interface",
+      "AddedOn": "2026-11-27T00:00:00"
     }
   ]
 }

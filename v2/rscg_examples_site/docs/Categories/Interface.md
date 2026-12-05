@@ -10,7 +10,7 @@ Number RSCG: 15
     
         4 [Farskeptic.AutoCompose](/docs/Farskeptic.AutoCompose) [![Nuget](https://img.shields.io/nuget/dt/Farskeptic.AutoCompose?label=Farskeptic.AutoCompose)](https://www.nuget.org/packages/Farskeptic.AutoCompose/) ![GitHub Repo stars](https://img.shields.io/github/stars/farskeptic/AutoCompose?style=social) 2024-03-16
     
-        5 [IfItQuacks](/docs/IfItQuacks) [![Nuget](https://img.shields.io/nuget/dt/IfItQuacks?label=IfItQuacks)](https://www.nuget.org/packages/IfItQuacks/) ![GitHub Repo stars](https://img.shields.io/github/stars/linkdotnet/IfItQuacks?style=social) 2026-12-05
+        5 [IfItQuacks](/docs/IfItQuacks) [![Nuget](https://img.shields.io/nuget/dt/IfItQuacks?label=IfItQuacks)](https://www.nuget.org/packages/IfItQuacks/) ![GitHub Repo stars](https://img.shields.io/github/stars/linkdotnet/IfItQuacks?style=social) 2026-11-27
     
         6 [MakeInterface.Generator](/docs/MakeInterface.Generator) [![Nuget](https://img.shields.io/nuget/dt/MakeInterface.Generator?label=MakeInterface.Generator)](https://www.nuget.org/packages/MakeInterface.Generator/) ![GitHub Repo stars](https://img.shields.io/github/stars/Frederik91/MakeInterface?style=social) 2024-01-19
     

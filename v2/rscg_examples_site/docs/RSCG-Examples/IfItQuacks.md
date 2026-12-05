@@ -53,14 +53,14 @@ Steven Giesel
   <img src="https://raw.githubusercontent.com/linkdotnet/IfItQuacks/main/assets/showcase.webp" alt="IfItQuacks: any class and anonymous types satisfy an interface, mismatches fail the build" />
 </p>
 
-# IfItQuacks
+### IfItQuacks
 
 [![Nuget](https://img.shields.io/nuget/dt/IfItQuacks?style=flat-square)](https://www.nuget.org/packages/IfItQuacks/)
 [![GitHub tag](https://img.shields.io/github/v/tag/linkdotnet/IfItQuacks?include_prereleases&logo=github&style=flat-square)](https://github.com/linkdotnet/IfItQuacks/releases)
 
 Compile-time checked structural (duck) typing for C#: "If it walks like a duck and quacks like a duck, it's a duck."
 
-## Getting Started
+###### Getting Started
 
 > dotnet add package IfItQuacks
 
@@ -97,9 +97,9 @@ To keep a duck-typed value around, convert it explicitly:
 List<INamed> names = [Duck.As<INamed>(new Person()), Duck.As<INamed>(new Mallard())];
 ```
 
-## Highlights
+###### Highlights
 
-### Anonymous types
+######### Anonymous types
 
 Like object literals in TypeScript, anonymous types are ducks too - perfect for tests and quick stubs:
 
@@ -109,7 +109,7 @@ new Greeter().Greet(new \{ Name = "Steven" }, new Mallard());
 IPerson stub = Duck.As<IPerson>(new \{ Name = "Donald", Age = 90 });
 ```
 
-### Compatible, not identical
+######### Compatible, not identical
 
 Members only have to fit, just like an assignment would:
 
@@ -129,7 +129,7 @@ public class Warehouse
 }
 ```
 
-### Test doubles without a mocking library
+######### Test doubles without a mocking library
 
 A member holding a delegate satisfies an interface method, `Duck.Stub` throws for everything that is missing, and `Duck.Merge` replaces a single member of a real object:
 
@@ -140,7 +140,7 @@ Order? saved = null;
 var spy = Duck.Merge<IRepository>(new \{ Save = (Action<Order>)(order => saved = order) }, realRepository);
 ```
 
-### Copies, not only views
+######### Copies, not only views
 
 `Duck.As` returns a view that forwards; `Duck.To` builds a value of its own, verified the same way:
 
@@ -150,7 +150,7 @@ public record CustomerDto(string Name, string Email);
 var dto = Duck.To<CustomerDto>(customer); // new CustomerDto(customer.Name, customer.Email)
 ```
 
-### Types derived from types
+######### Types derived from types
 
 `Pick`, `Omit`, `Partial`, `Readonly` and intersections, like TypeScript's mapped types. A derived
 interface would be dead weight in C# - under structural typing every fitting type satisfies it:
@@ -166,7 +166,7 @@ Render(new \{ Id = 3, Name = "Daisy", Email = "" });    // an object literal
 
 See [Mapped shapes](https://linkdotnet.github.io/IfItQuacks/articles/mapped_shapes.html).
 
-### Zero-allocation duck typing
+######### Zero-allocation duck typing
 
 Write the duck type as a constrained type parameter and the adapter is passed as a *type argument*
 instead of an interface - nothing is boxed, and the runtime specializes the method per shape:
@@ -183,7 +183,7 @@ constraint - the same as putting the concrete type in the signature. With three 
 method it is `10,459 ns` against `3,005 ns`, because a constrained call has no virtual dispatch left to
 guess. See [Constrained duck typing](https://linkdotnet.github.io/IfItQuacks/articles/constrained_duck_typing.html).
 
-### Fields count as properties
+######### Fields count as properties
 
 ```csharp
 public class LegacyPerson \{ public string Name = ""; }
@@ -191,7 +191,7 @@ public class LegacyPerson \{ public string Name = ""; }
 new Greeter().Greet(new LegacyPerson \{ Name = "Steven" }, new Mallard());
 ```
 
-### Equality
+######### Equality
 
 Adapters of the same instance are equal and hash alike, so they work as dictionary keys and in sets; `ToString` is forwarded. An adapter never equals the original itself - `Duck.Unwrap` gives you that back:
 
@@ -202,7 +202,7 @@ Duck.As<INamed>(person).Equals(person);                  // false
 Duck.Unwrap(Duck.As<INamed>(person)) is Person;          // true
 ```
 
-### And more
+######### And more
 
 - Any interface works, including framework ones: `Duck.As<IDisposable>(x)`, `IEnumerable<T>` parameters, ...
 - Extension methods: `[DuckTyped] static string Greet(this INamed n)` makes `person.Greet()` work
@@ -216,7 +216,7 @@ Duck.Unwrap(Duck.As<INamed>(person)) is Person;          // true
 - Zero setup: install the package, no project file changes
 - Cheap at build time: ~0.4 ms per duck-typed call site, nearly nothing when unused ([Benchmarks](https://linkdotnet.github.io/IfItQuacks/articles/benchmarks.html#compile-time-cost))
 
-## Documentation
+###### Documentation
 
 - [Getting started](https://linkdotnet.github.io/IfItQuacks/articles/getting_started.html)
 - [How does it work?](https://linkdotnet.github.io/IfItQuacks/articles/concepts.html) - including what gets allocated
@@ -228,7 +228,7 @@ Duck.Unwrap(Duck.As<INamed>(person)) is Person;          // true
 
 Runnable examples live in [`samples`](https://github.com/linkdotnet/IfItQuacks/tree/main/samples).
 
-## Support & Contributing
+###### Support & Contributing
 
 Thanks to all [contributors](https://github.com/linkdotnet/IfItQuacks/graphs/contributors) and people that are creating bug-reports and valuable input:
 
