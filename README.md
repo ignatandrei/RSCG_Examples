@@ -1,6 +1,6 @@
-# RSCG - 316 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
+# RSCG - 317 Examples of Roslyn Source Code Generators  / 16 created by Microsoft / 
 
-The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 316 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
+The RSCG_Examples repository is a comprehensive documentation system that automatically processes and showcases 317 Roslyn Source Code Generator (RSCG) examples. The system transforms individual RSCG projects into structured documentation with code examples and cross-referenced content with a searchable website  and code example  exports.
 
 This system serves as both a learning resource for .NET developers interested in source generators and an automated pipeline for maintaining up-to-date documentation about the RSCG ecosystem
 
@@ -24,8 +24,30 @@ If you want to be notified each time I add a new RSCG example , please click htt
 
 ## Content 
 
-Those are the 316 Roslyn Source Code Generators that I have tested you can see and download source code example.
+Those are the 317 Roslyn Source Code Generators that I have tested you can see and download source code example.
 ( including 16 from Microsoft )
+### 317. [IfItQuacks](https://ignatandrei.github.io/RSCG_Examples/v2/docs/IfItQuacks) , in the [Interface](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#interface) category 
+
+Generated on : 2026-12-05 => 05 December 2026
+
+<details>
+  <summary>Expand</summary>
+
+
+
+Author: Steven Giesel
+
+Compile-time checked structural (duck) typing for C# via a Roslyn source generator and interceptors. 
+
+Nuget: [https://www.nuget.org/packages/IfItQuacks/](https://www.nuget.org/packages/IfItQuacks/) 
+
+
+Link: [https://ignatandrei.github.io/RSCG_Examples/v2/docs/IfItQuacks](https://ignatandrei.github.io/RSCG_Examples/v2/docs/IfItQuacks)
+
+Source: [https://github.com/linkdotnet/IfItQuacks](https://github.com/linkdotnet/IfItQuacks)
+
+</details>
+
 ### 316. [Vitreous](https://ignatandrei.github.io/RSCG_Examples/v2/docs/Vitreous) , in the [Mediator](https://ignatandrei.github.io/RSCG_Examples/v2/docs/rscg-examples#mediator) category 
 
 Generated on : 2026-11-26 => 26 November 2026

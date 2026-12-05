@@ -1,0 +1,48 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "IfItQuacks",
+  "steps": 
+  [
+    {
+      "file": "IfItQuacksDemo/IfItQuacksDemo.csproj",
+      "description": "First, we add Nuget  [IfItQuacks](https://www.nuget.org/packages/IfItQuacks/) in csproj  ",
+      "pattern": "IfItQuacks"
+    }
+
+        ,{
+        "file": "IfItQuacksDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project IfItQuacksDemo/IfItQuacksDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "IfItQuacksDemo/obj/GX/IfItQuacks.Generator/IfItQuacks.Generator.IfItQuacksGenerator/IfItQuacksAttributes.g.cs",
+        "description": "Generated File 4  from 4 : IfItQuacksAttributes.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "IfItQuacksDemo/obj/GX/IfItQuacks.Generator/IfItQuacks.Generator.IfItQuacksGenerator/IfItQuacks.Interceptors.g.cs",
+        "description": "Generated File 3  from 4 : IfItQuacks.Interceptors.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "IfItQuacksDemo/obj/GX/IfItQuacks.Generator/IfItQuacks.Generator.IfItQuacksGenerator/IfItQuacks.Fallback.Greeter.Greet.g.cs",
+        "description": "Generated File 2  from 4 : IfItQuacks.Fallback.Greeter.Greet.g.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "IfItQuacksDemo/obj/GX/IfItQuacks.Generator/IfItQuacks.Generator.IfItQuacksGenerator/IfItQuacks.Adapters.g.cs",
+        "description": "Generated File 1  from 4 : IfItQuacks.Adapters.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}

@@ -315,3 +315,4 @@ Nr,Key,Source,Category
 314,GenericDtoSourceGenerator, https://github.com/stescobedo92/GenericDtoSourceGenerator,Mapper
 315,ScribanGen, https://github.com/dartk/ScribanGen,Templating
 316,Vitreous, https://github.com/DomDuva/Vitreous,Mediator
+317,IfItQuacks, https://github.com/linkdotnet/IfItQuacks,Interface

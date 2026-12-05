@@ -1,0 +1,1 @@
+Compile-time checked structural (duck) typing for C# via a Roslyn source generator and interceptors.
