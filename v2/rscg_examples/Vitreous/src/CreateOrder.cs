@@ -1,15 +1,15 @@
 using Vitreous;
 using Vitreous.Abstractions;
 
-public sealed record CreateOrderCommand(string Customer) : ICommand<Guid>;
+public sealed record CreateOrderCommand(string Customer) : ICommand<string>;
 
-public sealed class CreateOrderHandler : ICommandHandler<CreateOrderCommand, Guid>
+public sealed class CreateOrderHandler : ICommandHandler<CreateOrderCommand, string>
 {
-    public ValueTask<Result<Guid>> Handle(CreateOrderCommand command, CancellationToken ct = default)
+    public ValueTask<Result<string>> Handle(CreateOrderCommand command, CancellationToken ct = default)
     {
         if (string.IsNullOrWhiteSpace(command.Customer))
             return new(Error.Validation("Customer is required."));
 
-        return new(Guid.NewGuid());
+        return new(command.Customer +" -" + Guid.NewGuid());
     }
 }
