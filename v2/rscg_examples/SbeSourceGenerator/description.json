@@ -1,0 +1,33 @@
+{
+  "generator": {
+    "name": "SbeSourceGenerator",
+    "nuget": [
+      "https://www.nuget.org/packages/SbeSourceGenerator/"
+    ],
+    "link": "https://github.com/pedrosakuma/SbeSourceGenerator",
+    "author": "Pedro Sakuma",
+    "source": "https://github.com/pedrosakuma/SbeSourceGenerator"
+  },
+  "data": {
+    "goodFor": [
+      "Generating FIX Simple Binary Encoding message types from XML schemas",
+      "Zero-copy binary encoding and decoding",
+      "High-performance market-data and trading protocols"
+    ],
+    "csprojDemo": "SbeSourceGeneratorDemo.csproj",
+    "csFiles": [
+      "Program.cs",
+      "Schemas/trade.xml"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      ""
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

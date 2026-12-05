@@ -2537,6 +2537,14 @@
       "Source": "https://github.com/linkdotnet/IfItQuacks",
       "Category": "Interface",
       "AddedOn": "2026-11-27T00:00:00"
+    },
+    {
+      "Name": "SbeSourceGenerator",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/SbeSourceGenerator",
+      "NuGet": "https://www.nuget.org/packages/SbeSourceGenerator/",
+      "Source": "https://github.com/pedrosakuma/SbeSourceGenerator",
+      "Category": "Serializer",
+      "AddedOn": "2026-11-28T00:00:00"
     }
   ]
 }

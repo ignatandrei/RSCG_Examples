@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbe:messageSchema xmlns:sbe="http://fixprotocol.io/2016/sbe"
+                   package="SbeDemo"
+                   id="1"
+                   version="0"
+                   semanticVersion="1.0"
+                   description="Simple trade schema"
+                   byteOrder="littleEndian">
+  <types>
+    <composite name="MessageHeader">
+      <type name="blockLength" primitiveType="uint16"/>
+      <type name="templateId" primitiveType="uint16"/>
+      <type name="schemaId" primitiveType="uint16"/>
+      <type name="version" primitiveType="uint16"/>
+    </composite>
+
+    <type name="TradeId" primitiveType="int64"/>
+    <type name="Price" primitiveType="int64"/>
+    <type name="Quantity" primitiveType="int64"/>
+  </types>
+
+  <sbe:message name="Trade" id="1" description="Trade execution">
+    <field name="tradeId" id="1" type="TradeId"/>
+    <field name="price" id="2" type="Price"/>
+    <field name="quantity" id="3" type="Quantity"/>
+  </sbe:message>
+</sbe:messageSchema>
