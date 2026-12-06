@@ -1,0 +1,32 @@
+{
+  "generator": {
+    "name": "H.Ipc",
+    "nuget": [
+      "https://www.nuget.org/packages/H.Ipc/"
+    ],
+    "link": "https://github.com/HavenDV/H.Ipc",
+    "author": "HavenDV",
+    "source": "https://github.com/HavenDV/H.Ipc"
+  },
+  "data": {
+    "goodFor": [
+      "Generating named-pipe IPC clients and servers",
+      "Creating RPC proxies from ordinary interfaces",
+      "Boilerplate-free inter-process communication"
+    ],
+    "csprojDemo": "H.IpcDemo.csproj",
+    "csFiles": [
+      "Program.cs"
+    ],
+    "excludeDirectoryGenerated": [
+      ""
+    ],
+    "includeAdditionalFiles": [
+      ""
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

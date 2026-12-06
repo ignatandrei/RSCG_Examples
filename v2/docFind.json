@@ -1906,5 +1906,11 @@
     "category": "Serializer",
     "href": "/RSCG_Examples/v2/docs/SbeSourceGenerator/",
     "body": "Roslyn source generator that produces strongly typed code for Simple Binary Encoding (SBE) schemas."
+  },
+  {
+    "title": "H.Ipc",
+    "category": "Mediator",
+    "href": "/RSCG_Examples/v2/docs/H.Ipc/",
+    "body": "Core library for Inter-Process Communication."
   }
 ]

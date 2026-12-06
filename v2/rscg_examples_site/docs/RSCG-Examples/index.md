@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 318 RSCG list by category
-description: 318 RSCG list by category
+title: 319 RSCG list by category
+description: 319 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -1494,7 +1494,7 @@ import DocCardList from '@theme/DocCardList';
 ## Mediator 
 <details>
     
-  <summary>Expand Mediator =>examples:4</summary>
+  <summary>Expand Mediator =>examples:5</summary>
         
 
 
@@ -1514,6 +1514,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [Vitreous](/docs/Vitreous)
+
+        
+
+
+[H.Ipc](/docs/H.Ipc)
 
 </details>
     
@@ -2448,6 +2453,8 @@ flowchart LR;
     Mediator--> Immediate.Handlers((Immediate.Handlers))
 
     Mediator--> Vitreous((Vitreous))
+
+    Mediator--> H.Ipc((H.Ipc))
 
     Mixin--> MorrisMoxy((MorrisMoxy))
 

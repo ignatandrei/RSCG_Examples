@@ -2545,6 +2545,14 @@
       "Source": "https://github.com/pedrosakuma/SbeSourceGenerator",
       "Category": "Serializer",
       "AddedOn": "2026-11-28T00:00:00"
+    },
+    {
+      "Name": "H.Ipc",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/H.Ipc",
+      "NuGet": "https://www.nuget.org/packages/H.Ipc/",
+      "Source": "https://github.com/HavenDV/H.Ipc",
+      "Category": "Mediator",
+      "AddedOn": "2026-11-29T00:00:00"
     }
   ]
 }
