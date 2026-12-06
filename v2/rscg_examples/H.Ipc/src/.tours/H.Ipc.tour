@@ -1,0 +1,48 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "H.Ipc",
+  "steps": 
+  [
+    {
+      "file": "H.IpcDemo/H.IpcDemo.csproj",
+      "description": "First, we add Nuget  [H.Ipc](https://www.nuget.org/packages/H.Ipc/) in csproj  ",
+      "pattern": "H.Ipc"
+    }
+
+        ,{
+        "file": "H.IpcDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project H.IpcDemo/H.IpcDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "H.IpcDemo/obj/GX/H.Ipc.Generator/H.Generators.HIpcGenerator/IActionService.ServerRequests.generated.cs",
+        "description": "Generated File 4  from 4 : IActionService.ServerRequests.generated.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "H.IpcDemo/obj/GX/H.Ipc.Generator/H.Generators.HIpcGenerator/IActionService.ClientRequests.generated.cs",
+        "description": "Generated File 3  from 4 : IActionService.ClientRequests.generated.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "H.IpcDemo/obj/GX/H.Ipc.Generator/H.Generators.HIpcGenerator/ActionServiceClient.IpcClient.generated.cs",
+        "description": "Generated File 2  from 4 : ActionServiceClient.IpcClient.generated.cs ",
+        "line": 1
+        }
+    
+        ,{
+        "file": "H.IpcDemo/obj/GX/H.Ipc.Generator/H.Generators.HIpcGenerator/ActionService.IpcServer.generated.cs",
+        "description": "Generated File 1  from 4 : ActionService.IpcServer.generated.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}
