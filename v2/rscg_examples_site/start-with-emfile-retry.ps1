@@ -91,7 +91,7 @@ while ($true) {
         $process.WaitForExit()
         if ($emfileFound) {
             Write-Host "`nDetected EMFILE. Retrying in 60 seconds..."
-            Start-Sleep -Seconds 60
+            Start-Sleep -Seconds 10
             continue
         }
 

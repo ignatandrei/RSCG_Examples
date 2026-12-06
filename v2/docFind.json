@@ -1912,5 +1912,11 @@
     "category": "Mediator",
     "href": "/RSCG_Examples/v2/docs/H.Ipc/",
     "body": "Core library for Inter-Process Communication."
+  },
+  {
+    "title": "IeuanWalker.MinimalApi.Endpoints",
+    "category": "API",
+    "href": "/RSCG_Examples/v2/docs/IeuanWalker.MinimalApi.Endpoints/",
+    "body": "A source generator that brings clean, class-based endpoints to ASP.NET Core Minimal APIs. Inspired by FastEndpoints, but source-generated and designed to be as minimal as possible."
   }
 ]

@@ -1,0 +1,29 @@
+{
+  "generator": {
+    "name": "IeuanWalker.MinimalApi.Endpoints",
+    "nuget": [
+      "https://www.nuget.org/packages/IeuanWalker.MinimalApi.Endpoints/"
+    ],
+    "link": "https://github.com/IeuanWalker/MinimalApi.Endpoints",
+    "author": "Ieuan Walker",
+    "source": "https://github.com/IeuanWalker/MinimalApi.Endpoints"
+  },
+  "data": {
+    "goodFor": [
+      "Organize Minimal API endpoints into source-generated endpoint classes"
+    ],
+    "csprojDemo": "MinimalApiEndpointsDemo.csproj",
+    "csFiles": [
+      "Program.cs",
+      "HelloWorldEndpoint.cs"
+    ],
+    "excludeDirectoryGenerated":[
+        "Microsoft.AspNetCore.App.SourceGenerators",
+        "Microsoft.AspNetCore.OpenApi.SourceGenerators"
+    ]
+  },
+  "links": {
+    "blog": "",
+    "video": ""
+  }
+}

@@ -1,0 +1,36 @@
+
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "IeuanWalker.MinimalApi.Endpoints",
+  "steps": 
+  [
+    {
+      "file": "MinimalApiEndpointsDemo/MinimalApiEndpointsDemo.csproj",
+      "description": "First, we add Nuget  [IeuanWalker.MinimalApi.Endpoints](https://www.nuget.org/packages/IeuanWalker.MinimalApi.Endpoints/) in csproj  ",
+      "pattern": "IeuanWalker.MinimalApi.Endpoints"
+    }
+
+        ,{
+        "file": "MinimalApiEndpointsDemo/HelloWorldEndpoint.cs",
+        "description": "File HelloWorldEndpoint.cs  ",
+        "pattern": "this is the code"
+        }
+    
+        ,{
+        "file": "MinimalApiEndpointsDemo/Program.cs",
+        "description": "File Program.cs \r\n>> dotnet run --project MinimalApiEndpointsDemo/MinimalApiEndpointsDemo.csproj ",
+        "pattern": "this is the code"
+        }
+    
+
+        ,{
+        "file": "MinimalApiEndpointsDemo/obj/GX/IeuanWalker.MinimalApi.Endpoints.Generator/IeuanWalker.MinimalApi.Endpoints.Generator.EndpointGenerator/EndpointExtensions.g.cs",
+        "description": "Generated File 1  from 1 : EndpointExtensions.g.cs ",
+        "line": 1
+        }
+    
+  ],
+
+  "ref": "main"
+
+}
