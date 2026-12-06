@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
-title: 319 RSCG list by category
-description: 319 RSCG list by category
+title: 320 RSCG list by category
+description: 320 RSCG list by category
 slug: /rscg-examples
 ---
 
@@ -59,7 +59,7 @@ import DocCardList from '@theme/DocCardList';
 ## API 
 <details>
     
-  <summary>Expand API =>examples:12</summary>
+  <summary>Expand API =>examples:13</summary>
         
 
 
@@ -119,6 +119,11 @@ import DocCardList from '@theme/DocCardList';
 
 
 [ErrorOrX](/docs/ErrorOrX)
+
+        
+
+
+[IeuanWalker.MinimalApi.Endpoints](/docs/IeuanWalker.MinimalApi.Endpoints)
 
 </details>
     
@@ -1979,6 +1984,8 @@ flowchart LR;
     API--> XmlCommentGenerator((XmlCommentGenerator))
 
     API--> ErrorOrX((ErrorOrX))
+
+    API--> IeuanWalker.MinimalApi.Endpoints((IeuanWalker.MinimalApi.Endpoints))
 
     Async--> HsuSgSync((HsuSgSync))
 
