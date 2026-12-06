@@ -2529,6 +2529,38 @@
       "Source": "https://github.com/DomDuva/Vitreous",
       "Category": "Mediator",
       "AddedOn": "2026-11-26T00:00:00"
+    },
+    {
+      "Name": "IfItQuacks",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/IfItQuacks",
+      "NuGet": "https://www.nuget.org/packages/IfItQuacks/",
+      "Source": "https://github.com/linkdotnet/IfItQuacks",
+      "Category": "Interface",
+      "AddedOn": "2026-11-27T00:00:00"
+    },
+    {
+      "Name": "SbeSourceGenerator",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/SbeSourceGenerator",
+      "NuGet": "https://www.nuget.org/packages/SbeSourceGenerator/",
+      "Source": "https://github.com/pedrosakuma/SbeSourceGenerator",
+      "Category": "Serializer",
+      "AddedOn": "2026-11-28T00:00:00"
+    },
+    {
+      "Name": "H.Ipc",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/H.Ipc",
+      "NuGet": "https://www.nuget.org/packages/H.Ipc/",
+      "Source": "https://github.com/HavenDV/H.Ipc",
+      "Category": "Mediator",
+      "AddedOn": "2026-11-29T00:00:00"
+    },
+    {
+      "Name": "IeuanWalker.MinimalApi.Endpoints",
+      "Link": "https://ignatandrei.github.io/RSCG_Examples/v2/docs/IeuanWalker.MinimalApi.Endpoints",
+      "NuGet": "https://www.nuget.org/packages/IeuanWalker.MinimalApi.Endpoints/",
+      "Source": "https://github.com/IeuanWalker/MinimalApi.Endpoints",
+      "Category": "API",
+      "AddedOn": "2026-11-30T00:00:00"
     }
   ]
 }
